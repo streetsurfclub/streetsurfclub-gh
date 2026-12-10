@@ -29,7 +29,7 @@ import { PageAttributes } from './page.model';
         </a>
         <ul class="nav-links">
           <li>
-            <a routerLink="/" [routerLinkActiveOptions]="{ exact: true }" routerLinkActive="active">Home</a>
+            <a routerLink="/" [routerLinkActiveOptions]="{ exact: true }" routerLinkActive="active">Start</a>
           </li>
           @for (page of pages; track page.attributes.slug) {
             <li>
@@ -41,18 +41,18 @@ import { PageAttributes } from './page.model';
           class="menu-btn"
           popovertarget="mobile-nav"
           popovertargetaction="show"
-          aria-label="Open navigation"
+          aria-label="Navigation öffnen"
         >
           &#9776;
         </button>
       </nav>
     </header>
-    <nav id="mobile-nav" popover aria-label="Mobile navigation">
+    <nav id="mobile-nav" popover aria-label="Mobile Navigation">
       <ul>
         <li>
           <a routerLink="/" [routerLinkActiveOptions]="{ exact: true }" routerLinkActive="active"
              popovertarget="mobile-nav" popovertargetaction="hide"
-             (click)="closeMenu()">Home</a>
+             (click)="closeMenu()">Start</a>
         </li>
         @for (page of pages; track page.attributes.slug) {
           <li>
@@ -75,7 +75,7 @@ import { PageAttributes } from './page.model';
           </div>
           @if (settings?.socialLinks?.length) {
             <div>
-              <h2>Follow</h2>
+              <h2>Folge uns</h2>
               <ul class="social-links">
                 @for (link of settings?.socialLinks; track link.url) {
                   <li>

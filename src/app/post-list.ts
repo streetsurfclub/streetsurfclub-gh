@@ -46,15 +46,15 @@ export const POSTS_PER_PAGE = 12;
           }
         </li>
       } @empty {
-        <li>No posts yet.</li>
+        <li>Noch keine Beiträge.</li>
       }
     </ul>
 
     @if (totalPages() > 1) {
-      <nav class="pagination" aria-label="Blog pagination">
+      <nav class="pagination" aria-label="Beitrags-Seitennavigation">
         @if (page() > 1) {
           <a class="page-link" [routerLink]="page() === 2 ? '/' : '/posts/' + (page() - 1)"
-            >&larr; Newer</a
+            >&larr; Neuere</a
           >
         }
         @for (p of pages(); track p) {
@@ -65,7 +65,7 @@ export const POSTS_PER_PAGE = 12;
           }
         }
         @if (page() < totalPages()) {
-          <a class="page-link" [routerLink]="'/posts/' + (page() + 1)">Older &rarr;</a>
+          <a class="page-link" [routerLink]="'/posts/' + (page() + 1)">Ältere &rarr;</a>
         }
       </nav>
     }

@@ -43,7 +43,7 @@ export const routeMeta: RouteMeta = {
   template: `
     @if (post$ | async; as post) {
       <article class="post">
-        <a routerLink="/" class="back">&larr; All posts</a>
+        <a routerLink="/" class="back">&larr; Alle Beiträge</a>
         <h1>{{ post.attributes.title }}</h1>
         <p class="meta">
           <time [attr.datetime]="post.attributes.publishedAt">{{ post.attributes.publishedAt | date: 'mediumDate' }}</time>

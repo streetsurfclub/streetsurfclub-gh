@@ -9,7 +9,7 @@ import { PostList, POSTS_PER_PAGE } from '../post-list';
 import { PostSearch, filterPostsByQuery, filterPostsByTag } from '../post-search';
 
 export const routeMeta: RouteMeta = {
-  title: 'Posts',
+  title: 'Beiträge',
 };
 
 @Component({
@@ -18,17 +18,17 @@ export const routeMeta: RouteMeta = {
   template: `
     <section class="section">
       <div class="container">
-        <h1>Posts{{ page() > 1 ? ' — page ' + page() : '' }}</h1>
+        <h1>Beiträge{{ page() > 1 ? ' — Seite ' + page() : '' }}</h1>
         <app-post-search />
         @if (results(); as results) {
           <p class="search-info">
             @if (tag(); as tag) {
-              Posts tagged <strong>#{{ tag }}</strong>
+              Beiträge mit <strong>#{{ tag }}</strong>
             } @else {
-              {{ results.length }} result{{ results.length === 1 ? '' : 's' }} for
-              &ldquo;{{ query() }}&rdquo;
+              {{ results.length }} Ergebnis{{ results.length === 1 ? '' : 'se' }} für
+              &bdquo;{{ query() }}&rdquo;
             }
-            &mdash; <a [routerLink]="[]" [queryParams]="{ tag: null, q: null }">reset</a>
+            &mdash; <a [routerLink]="[]" [queryParams]="{ tag: null, q: null }">zurücksetzen</a>
           </p>
         }
         <app-post-list [posts]="posts()" [page]="effectivePage()" [totalPages]="totalPages()" />
