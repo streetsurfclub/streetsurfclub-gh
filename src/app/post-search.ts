@@ -49,8 +49,8 @@ export function filterPostsByTag(
       <input
         type="search"
         name="q"
-        placeholder="Search posts…"
-        aria-label="Search posts"
+        placeholder="Beiträge suchen…"
+        aria-label="Beiträge durchsuchen"
         [value]="query()"
         (input)="onInput($event)"
       />

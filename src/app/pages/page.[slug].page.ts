@@ -11,7 +11,7 @@ import { PageAttributes } from '../page.model';
   template: `
     @if (page$ | async; as page) {
       <article class="post">
-        <a routerLink="/" class="back">&larr; Home</a>
+        <a routerLink="/" class="back">&larr; Start</a>
         <h1>{{ page.attributes.title }}</h1>
         <analog-markdown class="post-content" [content]="page.content" />
       </article>

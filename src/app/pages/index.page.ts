@@ -45,12 +45,12 @@ import { PostSearch, filterPostsByQuery, filterPostsByTag } from '../post-search
         @if (results(); as results) {
           <p class="search-info">
             @if (tag(); as tag) {
-              Posts tagged <strong>#{{ tag }}</strong>
+              Beiträge mit <strong>#{{ tag }}</strong>
             } @else {
-              {{ results.length }} result{{ results.length === 1 ? '' : 's' }} for
-              &ldquo;{{ query() }}&rdquo;
+              {{ results.length }} Ergebnis{{ results.length === 1 ? '' : 'se' }} für
+              &bdquo;{{ query() }}&rdquo;
             }
-            &mdash; <a [routerLink]="[]" [queryParams]="{ tag: null, q: null }">reset</a>
+            &mdash; <a [routerLink]="[]" [queryParams]="{ tag: null, q: null }">zurücksetzen</a>
           </p>
         }
         <app-post-list [posts]="posts()" [page]="1" [totalPages]="totalPages()" />
