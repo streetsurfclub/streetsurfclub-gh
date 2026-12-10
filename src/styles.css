@@ -1,43 +1,46 @@
 @import 'prismjs/themes/prism.css';
 
-/* ── Tokens — Le Corbusier Salubra 1959, ALL 20 tones (4320A–4320W, via
-   lecorbusier-mcp). No wall/accent split: any tone may serve any role,
-   constrained only by WCAG — text ≥ 4.5:1 (large text ≥ 3:1), UI ≥ 3:1  ── */
+/* ── Tokens — Le Corbusier Salubra, via lecorbusier-mcp. Combination B:
+   light surfaces from the 1931 klaviatur (32xxx) on outremer gris, dark page
+   32101 rouge rubia with one hue family per heading level; accents mixed
+   1931/1959. Any tone may serve any role, constrained only by WCAG —
+   text ≥ 4.5:1 (large text ≥ 3:1), UI ≥ 3:1. Foregrounds picked with
+   get_neighbor_colors mode "contrast" + WCAG check ── */
 
 :root {
   color-scheme: light;
   --font: 'Lexend', system-ui, sans-serif;
 
-  /* wall tones — surfaces */
-  --bg: #FFFCEB;             /* 4320B blanc ivoire */
-  --band: #F2B573;           /* 4320L ocre jaune clair — hero, table heads */
-  --pill: #F7CC9D;           /* 4320P terre sienne claire 59 — tags, hovers */
-  --quote-bg: #7FACC6;       /* 4320N bleu céruléen 59 — blockquote */
-  --code-bg: #899498;        /* 4320O gris clair 59 — code */
-  --on-band: #080F15;        /* 4320E noir d'ivoire on ocre (10.7:1) */
-  --on-pill: #69372B;        /* 4320D terre sienne brûlée 59 on terre sienne claire (6.5:1) */
-  --code-ink: #080F15;       /* 4320E on gris clair (6.2:1) */
+  /* wall tones 1931 — surfaces */
+  --bg: #E2E7DC;             /* 32024 outremer gris */
+  --band: #D28B7A;           /* 32111 l'ocre rouge moyen — hero, table heads */
+  --pill: #F7D6BD;           /* 32091 rose pâle — tags, hovers */
+  --quote-bg: #7FB4B5;       /* 32032 céruléen moyen — blockquote */
+  --code-bg: #B8A996;        /* 32142 ombre naturelle claire — code */
+  --on-band: #080F15;        /* 4320E on l'ocre rouge moyen (7.1:1), on céruléen moyen (8.4:1) */
+  --on-pill: #5D3833;        /* 32120 terre sienne brûlée 31 on rose pâle (7.4:1) */
+  --code-ink: #080F15;       /* 4320E on ombre naturelle claire (8.4:1) */
 
   /* accent tones — text / borders / highlights */
-  --ink: #080F15;            /* 4320E noir d'ivoire on blanc ivoire (18.7:1) */
-  --h1: #D15C32;             /* 4320S orange vif (3.9:1 — h1 ≥ 24px bold = large) */
-  --h2: #0E2D58;             /* 4320T bleu outremer foncé (13.3:1) */
-  --h3: #6C2B3B;             /* 4320M le rubis (10.0:1) */
-  --h4: #616F74;             /* 4320H gris 59 (5.1:1) */
-  --h5: #69372B;             /* 4320D terre sienne brûlée 59 (9.3:1) */
-  --muted: #333230;          /* 4320R ombre naturelle 59 on blanc ivoire (12.4:1) */
-  --primary: #395A8E;        /* 4320K bleu outremer 59 — links (6.7:1) */
-  --nav-link: #A33A29;       /* 4320A rouge vermillon 59 — nav, klar sichtbar (6.4:1) */
-  --accent: #F4BD48;         /* 4320W le jaune vif — buttons */
-  --on-accent: #080F15;      /* 4320E on le jaune vif (11.2:1) */
-  --accent-hover: #0E2D58;   /* 4320T — button hover */
-  --on-accent-hover: #F4BD48;/* 4320W on bleu outremer foncé (8.0:1) */
-  --highlight: #A33A29;      /* 4320A rouge vermillon 59 — underlines, quote border */
-  --strong-bg: #0E2D58;      /* 4320T — current page, active nav item */
-  --strong-fg: #F4BD48;      /* 4320W on bleu outremer foncé (8.0:1) */
-  --sel-bg: #0E2D58;         /* 4320T — text selection */
-  --sel-fg: #F4BD48;         /* 4320W (8.0:1) */
-  --line: color-mix(in srgb, #559778 55%, transparent); /* 4320G vert 59 — border hue, distinct from noir text */
+  --ink: #080F15;            /* 4320E on outremer gris (15.3:1) */
+  --h1: #D15C32;             /* 4320S orange vif (3.2:1 — h1 ≥ 24px bold = large) */
+  --h2: #366C8E;             /* 32030 bleu céruléen 31 (4.5:1) */
+  --h3: #6C2B3B;             /* 4320M le rubis (8.2:1) */
+  --h4: #49443B;             /* 32140 ombre naturelle 31 (7.7:1) */
+  --h5: #69372B;             /* 4320D terre sienne brûlée 59 (7.7:1) */
+  --muted: #333230;          /* 4320R on outremer gris (10.2:1) */
+  --primary: #395A8E;        /* 4320K — links (5.5:1) */
+  --nav-link: #A33A29;       /* 4320A — nav (5.2:1) */
+  --accent: #9C2128;         /* 32090 rouge vermillon 31 — buttons */
+  --on-accent: #FFF1CE;      /* 32001 blanc on rouge vermillon 31 (7.0:1) */
+  --accent-hover: #47332C;   /* 32130 terre d'ombre brûlée 31 — button hover */
+  --on-accent-hover: #F4BD48;/* 4320W on terre d'ombre brûlée 31 (6.9:1) */
+  --highlight: #A33A29;      /* 4320A — underlines, quote border (5.2:1) */
+  --strong-bg: #366C8E;      /* 32030 bleu céruléen 31 — current page, active nav */
+  --strong-fg: #FFF1CE;      /* 32001 blanc on bleu céruléen 31 (5.1:1) */
+  --sel-bg: #811C35;         /* 32100 rouge carmin — text selection */
+  --sel-fg: #FFF1CE;         /* 32001 (8.7:1) */
+  --line: color-mix(in srgb, #2C695A 55%, transparent); /* 32040 vert anglais — border hue, distinct from noir text */
 
   --radius: 7px;
   --control-h: 52px;      /* shared height: search field + hamburger button */
@@ -46,27 +49,27 @@
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    /* dark page: terre d'ombre brûlée 31…59 — with the role split gone, dark
-       accents may be surfaces; 8 tones pass ≥ 4.5:1 as text on it */
-    --bg: #2F2624;           /* 4320J terre d'ombre brûlée 59 */
-    --code-bg: #F7CC9D;      /* 4320P terre sienne claire 59 */
-    --ink: #FFFCEB;          /* 4320B blanc ivoire (14.3:1) */
-    --h1: #F4BD48;           /* 4320W le jaune vif (8.6:1) */
-    --h2: #F7CC9D;           /* 4320P terre sienne claire (9.9:1) */
-    --h3: #7FACC6;           /* 4320N bleu céruléen 59 (6.1:1) */
-    --h4: #A4AA35;           /* 4320F vert olive vif (5.9:1) */
-    --h5: #F2B573;           /* 4320L ocre jaune clair (8.2:1) */
-    --muted: #DE8DA0;        /* 4320C rose vif (5.9:1) */
-    --primary: #F4BD48;      /* 4320W (8.6:1) */
-    --nav-link: #899498;     /* 4320O gris clair 59 (4.7:1) — distinct from body */
-    --accent: #D15C32;       /* 4320S orange vif — buttons */
-    --on-accent: #080F15;    /* 4320E on orange vif (4.9:1) */
-    --accent-hover: #6C2B3B; /* 4320M le rubis */
-    --on-accent-hover: #F4BD48; /* 4320W on rubis (6.0:1) */
-    --highlight: #DE8DA0;    /* 4320C rose vif (5.9:1 — also safe as link hover) */
-    --strong-bg: #F2B573;    /* 4320L ocre */
-    --strong-fg: #080F15;    /* 4320E on ocre (10.7:1) */
-    --line: color-mix(in srgb, #FFFCEB 25%, transparent); /* 4320B — border hue */
+    /* dark page: 32101 rouge rubia — every fg below passes ≥ 4.5:1 on it.
+       Headings get one hue family each: jaune / outremer / vert / rose / sienne */
+    --bg: #901442;           /* 32101 rouge rubia (darker carmin) */
+    --code-bg: #FADEC3;      /* 32123 terre sienne pâle */
+    --ink: #FFF1CE;          /* 32001 blanc (7.9:1) */
+    --h1: #F4BD48;           /* 4320W le jaune vif — yellow (5.2:1) */
+    --h2: #CAD8CD;           /* 32034 céruléen pâle — pale cyan (6.0:1) */
+    --h3: #CEDE9F;           /* 32053 vert jaune clair — green (6.2:1) */
+    --h4: #F7D6BD;           /* 32091 rose pâle — rose (6.5:1) */
+    --h5: #FADEC3;           /* 32123 terre sienne pâle — warm (6.9:1) */
+    --muted: #E2E7DC;        /* 32024 outremer gris (7.1:1) */
+    --primary: #F4BD48;      /* 4320W (5.2:1) */
+    --nav-link: #A1C977;     /* 32052 vert clair (4.7:1) — distinct hue from muted + h3 */
+    --accent: #2C695A;       /* 32040 vert anglais — buttons, complementary to rubia */
+    --on-accent: #FFF1CE;    /* 32001 on vert anglais (5.7:1) */
+    --accent-hover: #47332C; /* 32130 terre d'ombre brûlée 31 */
+    --on-accent-hover: #F4BD48; /* 4320W on terre d'ombre brûlée 31 (6.9:1) */
+    --highlight: #F2B573;    /* 4320L ocre jaune clair (4.9:1 — also safe as link hover) */
+    --strong-bg: #F8D5B0;    /* 32060 ocre */
+    --strong-fg: #080F15;    /* 4320E on ocre (13.9:1) */
+    --line: color-mix(in srgb, #FFF1CE 25%, transparent); /* 32001 — border hue */
   }
 }
 
@@ -119,7 +122,7 @@ a {
 }
 
 a:hover {
-  color: var(--highlight);   /* 4320A light (6.4:1) / 4320W dark (4.6:1) */
+  color: var(--highlight);   /* 4320A light (5.2:1) / 4320L dark (4.9:1) */
   text-decoration-thickness: 2px;
 }
 
@@ -169,15 +172,15 @@ pre .token {
 blockquote {
   margin: 0 0 1rem;
   padding: 0.75rem 1.25rem;
-  border-left: 6px solid var(--highlight); /* 4320A / 4320W */
-  background: var(--quote-bg);             /* 4320N bleu céruléen 59 */
-  color: var(--on-band);                   /* 4320E noir d'ivoire (7.9:1) */
+  border-left: 6px solid var(--highlight); /* 4320A / 4320L */
+  background: var(--quote-bg);             /* 32032 céruléen moyen */
+  color: var(--on-band);                   /* 4320E noir d'ivoire (8.4:1) */
   border-radius: 0 var(--radius) var(--radius) 0;
 }
 
 hr {
   border: none;
-  border-top: 2px solid var(--highlight); /* 4320A / 4320W */
+  border-top: 2px solid var(--highlight); /* 4320A / 4320L */
   margin: 2rem 0;
 }
 
@@ -200,7 +203,7 @@ th {
 
 @media (prefers-color-scheme: light) {
   tbody tr:hover {
-    background: #F7CC9D;     /* 4320P terre sienne claire 59 */
+    background: #FADEC3;     /* 32123 terre sienne pâle — muted on it 9.9:1 */
   }
 }
 
@@ -248,7 +251,7 @@ app-root {
   top: 0;
   z-index: 50;
   background: var(--bg);
-  border-bottom: 3px solid var(--highlight); /* 4320A / 4320W */
+  border-bottom: 3px solid var(--highlight); /* 4320A / 4320L */
 }
 
 .site-nav {
@@ -272,7 +275,7 @@ app-root {
 
 .site-nav .brand-text::after {
   content: '.';
-  color: var(--highlight);   /* 4320A rouge vermillon 59 / 4320W dark */
+  color: var(--highlight);   /* 4320A light / 4320L dark */
 }
 
 /* Logo in the nav — wordmark, dark variant via <picture> media query.
@@ -306,7 +309,7 @@ app-root {
 }
 
 .nav-links a:hover {
-  color: var(--h5);          /* 4320D terre sienne brûlée (9.3:1) / 4320L dark */
+  color: var(--h5);          /* 4320D light (7.7:1) / 32123 dark (6.9:1) */
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-decoration-color: var(--highlight);
@@ -412,10 +415,10 @@ app-root {
   }
 }
 
-/* ── Hero band — ocre jaune clair 59 (4320L), noir d'ivoire text ────── */
+/* ── Hero band — l'ocre rouge moyen 32111, noir d'ivoire text (7.1:1) ─── */
 
 .hero {
-  background: var(--band);   /* 4320L ocre jaune clair — solid, no gradient */
+  background: var(--band);   /* 32111 l'ocre rouge moyen — solid, no gradient */
   text-align: center;
   padding-block: clamp(24px, 2vw, 72px);
 }
@@ -440,7 +443,7 @@ app-root {
   font-size: clamp(0.95rem, 0.9rem + 0.4vw, 1.0625rem);
 }
 
-/* ── Buttons — le jaune vif → bleu outremer foncé on hover ───────────── */
+/* ── Buttons — rouge vermillon 31 → terre d'ombre brûlée 31 on hover ──── */
 
 .btn {
   display: inline-block;
@@ -501,23 +504,28 @@ li[class^="tag-"] {
 }
 
 /* accent top edge per card — light mode, all 10 Salubra-1959 accents,
-   every one ≥ 3:1 vs blanc ivoire (ratios computed WCAG-style) */
+   every one ≥ 3:1 vs outremer gris 32024 (ratios computed WCAG-style) */
 @media (prefers-color-scheme: light) {
-  .post-list li:nth-child(10n+1)  .post-card { border-top-color: #A33A29; } /* 4320A rouge vermillon 59 (6.4:1) */
-  .post-list li:nth-child(10n+2)  .post-card { border-top-color: #0E2D58; } /* 4320T bleu outremer foncé (13.3:1) */
-  .post-list li:nth-child(10n+3)  .post-card { border-top-color: #D15C32; } /* 4320S orange vif (3.9:1) */
-  .post-list li:nth-child(10n+4)  .post-card { border-top-color: #559778; } /* 4320G vert 59 (3.4:1) */
-  .post-list li:nth-child(10n+5)  .post-card { border-top-color: #395A8E; } /* 4320K bleu outremer 59 (6.7:1) */
-  .post-list li:nth-child(10n+6)  .post-card { border-top-color: #6C2B3B; } /* 4320M le rubis (10.0:1) */
-  .post-list li:nth-child(10n+7)  .post-card { border-top-color: #69372B; } /* 4320D terre sienne brûlée 59 (9.3:1) */
-  .post-list li:nth-child(10n+8)  .post-card { border-top-color: #333230; } /* 4320R ombre naturelle 59 (12.4:1) */
-  .post-list li:nth-child(10n+9)  .post-card { border-top-color: #2F2624; } /* 4320J terre d'ombre brûlée 59 (14.3:1) */
-  .post-list li:nth-child(10n+10) .post-card { border-top-color: #080F15; } /* 4320E noir d'ivoire (18.7:1) */
+  .post-list li:nth-child(10n+1)  .post-card { border-top-color: #A33A29; } /* 4320A rouge vermillon 59 (5.2:1) */
+  .post-list li:nth-child(10n+2)  .post-card { border-top-color: #0E2D58; } /* 4320T bleu outremer foncé (10.9:1) */
+  .post-list li:nth-child(10n+3)  .post-card { border-top-color: #D15C32; } /* 4320S orange vif (3.2:1) */
+  .post-list li:nth-child(10n+4)  .post-card { border-top-color: #2C695A; } /* 32040 vert anglais (5.1:1) */
+  .post-list li:nth-child(10n+5)  .post-card { border-top-color: #395A8E; } /* 4320K bleu outremer 59 (5.5:1) */
+  .post-list li:nth-child(10n+6)  .post-card { border-top-color: #6C2B3B; } /* 4320M le rubis (8.2:1) */
+  .post-list li:nth-child(10n+7)  .post-card { border-top-color: #69372B; } /* 4320D terre sienne brûlée 59 (7.7:1) */
+  .post-list li:nth-child(10n+8)  .post-card { border-top-color: #333230; } /* 4320R ombre naturelle 59 (10.2:1) */
+  .post-list li:nth-child(10n+9)  .post-card { border-top-color: #2F2624; } /* 4320J terre d'ombre brûlée 59 (11.7:1) */
+  .post-list li:nth-child(10n+10) .post-card { border-top-color: #080F15; } /* 4320E noir d'ivoire (15.3:1) */
 
-  /* card backgrounds rotate through pâle wall tones — body text ≥ 4.5:1 on each */
-  .post-list li:nth-child(4n+2) .post-card { background: #F7CC9D; } /* 4320P — muted on it 8.6:1 */
-  .post-list li:nth-child(4n+3) .post-card { background: #F2B573; } /* 4320L — 7.1:1 */
-  .post-list li:nth-child(4n)   .post-card { background: #7FACC6; } /* 4320N — 5.3:1 */
+  /* card backgrounds rotate through 1931 pâle wall tones — body text ≥ 4.5:1 on each */
+  .post-list li:nth-child(4n+1) .post-card { background: #CAD8CD; } /* 32034 céruléen pâle — muted 8.7:1 */
+  .post-list li:nth-child(4n+2) .post-card { background: #C6D4BD; } /* 32042 vert anglais pâle — 8.3:1 */
+  .post-list li:nth-child(4n+3) .post-card { background: #F9DAC1; } /* 32082 orange pâle — 9.7:1 */
+  .post-list li:nth-child(4n)   .post-card { background: #FADEC3; } /* 32123 terre sienne pâle — 9.9:1 */
+
+  /* card h2 needs its own ink: --h2 céruléen 32030 drops to 3.7:1 on the green/cyan
+     cards; bleu outremer foncé keeps it 8.8–10.6:1 on all four */
+  .post-card h2 { color: #0E2D58; } /* 4320T — 9.3:1 / 8.8:1 / 10.3:1 / 10.6:1 */
 }
 
 @media (hover: hover) {
@@ -627,18 +635,18 @@ a.page-link:hover {
   list-style: none;
   font-size: 0.78rem;
   font-weight: 500;
-  color: var(--on-pill);   /* 4320D terre sienne brûlée 59 */
-  background: var(--pill); /* 4320P terre sienne claire 59 */
+  color: var(--on-pill);   /* 32120 terre sienne brûlée 31 on rose pâle (7.4:1) */
+  background: var(--pill); /* 32091 rose pâle */
   border-radius: var(--radius);
   padding: 0.2rem 0.6rem;
 }
 
 /* tag pills: stable slot per tag (djb2 hash in tag-color.ts) across 4 wall
-   tones, accent text ≥ 4.5:1 on each — same tag, same color, everywhere */
-.tags li.tag-c0 { background: #F7CC9D; color: #69372B; } /* 4320P / 4320D (6.5:1) */
-.tags li.tag-c1 { background: #F2B573; color: #080F15; } /* 4320L / 4320E (10.7:1) */
-.tags li.tag-c2 { background: #7FACC6; color: #080F15; } /* 4320N / 4320E (7.9:1) */
-.tags li.tag-c3 { background: #899498; color: #080F15; } /* 4320O / 4320E (6.2:1) */
+   tones 1931, accent text ≥ 4.5:1 on each — same tag, same color, everywhere */
+.tags li.tag-c0 { background: #F7D6BD; color: #5D3833; } /* 32091 rose pâle / 32120 (7.4:1) */
+.tags li.tag-c1 { background: #D28B7A; color: #080F15; } /* 32111 l'ocre rouge moyen / 4320E (7.1:1) */
+.tags li.tag-c2 { background: #7FB4B5; color: #080F15; } /* 32032 céruléen moyen / 4320E (8.4:1) */
+.tags li.tag-c3 { background: #B8A996; color: #080F15; } /* 32142 ombre naturelle claire / 4320E (8.4:1) */
 
 /* tag pills link to the prerendered /tag/<slug> filter page */
 .tags li a {
@@ -674,7 +682,7 @@ a.page-link:hover {
   font-size: 1.05rem;
   color: var(--ink);
   background: var(--bg);
-  border: 2px solid var(--line);
+  border: 1px solid var(--line);   /* same border as .post-card */
   border-radius: var(--radius);
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
@@ -772,12 +780,12 @@ a.page-link:hover {
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6'/%3E%3Cpolyline points='15 3 21 3 21 9'/%3E%3Cline x1='10' y1='14' x2='21' y2='3'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
-/* ── Footer — dark band: wall gris foncé 59 bg, accent text ─────────── */
+/* ── Footer — dark band: 32101 rouge rubia bg, warm light text ───────── */
 
 .site-footer {
-  background: #4A535B;       /* 4320U gris foncé 59 */
-  color: #FFFCEB;            /* 4320B blanc ivoire (7.6:1 on gris foncé) */
-  border-top: 6px solid var(--highlight); /* 4320A light / 4320C dark */
+  background: #901442;       /* 32101 rouge rubia */
+  color: #FFF1CE;            /* 32001 blanc (7.9:1 on rouge rubia) */
+  border-top: 6px solid var(--highlight); /* 4320A light / 4320L dark */
   padding: clamp(60px, 8vw, 100px) 0 40px;
 }
 
@@ -790,7 +798,7 @@ a.page-link:hover {
 }
 
 .site-footer .brand {
-  color: #DE8DA0;            /* 4320C rose vif — 20px bold = large text, 3.1:1 ≥ 3:1 */
+  color: #F7D6BD;            /* 32091 rose pâle — 20px bold = large text, 6.5:1 ≥ 3:1 */
   font-weight: 700;
   font-size: 1.25rem;
   text-decoration: none;
@@ -802,7 +810,7 @@ a.page-link:hover {
 }
 
 .site-footer h2 {
-  color: #F7CC9D;            /* 4320P terre sienne claire (5.3:1) */
+  color: #FADEC3;            /* 32123 terre sienne pâle (6.9:1) */
   font-size: 1.05rem;
   font-weight: 600;
   margin-bottom: 0.75rem;
@@ -818,19 +826,19 @@ a.page-link:hover {
 }
 
 .social-links a {
-  color: #FFFCEB;            /* 4320B blanc ivoire (7.6:1) */
+  color: #FFF1CE;            /* 32001 blanc (7.9:1) */
   font-size: 0.9rem;
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .social-links a:hover {
-  color: #F4BD48;            /* 4320W le jaune vif (4.6:1) */
+  color: #F8D5B0;            /* 32060 ocre (6.4:1) */
   text-decoration: underline;
 }
 
 .copyright {
-  border-top: 1px solid color-mix(in srgb, #FFFCEB 30%, transparent); /* 4320B */
+  border-top: 1px solid color-mix(in srgb, #FFF1CE 30%, transparent); /* 32001 */
   margin-top: 40px;
   padding-top: 24px;
   font-size: 0.8rem;
@@ -839,51 +847,54 @@ a.page-link:hover {
 /* ── Dark mode extras ────────────────────────────────────────────────── */
 
 @media (prefers-color-scheme: dark) {
-  /* accent top edge per card — dark mode, all ≥ 3:1 vs gris foncé 59 */
-  /* card top edge — dark mode, 5 tones all ≥ 4.5:1 vs terre d'ombre brûlée */
-  .post-list li:nth-child(5n+1) .post-card { border-top-color: #F4BD48; } /* 4320W (8.6:1) */
-  .post-list li:nth-child(5n+2) .post-card { border-top-color: #DE8DA0; } /* 4320C (5.9:1) */
-  .post-list li:nth-child(5n+3) .post-card { border-top-color: #A4AA35; } /* 4320F (5.9:1) */
-  .post-list li:nth-child(5n+4) .post-card { border-top-color: #F7CC9D; } /* 4320P (9.9:1) */
-  .post-list li:nth-child(5n)   .post-card { border-top-color: #7FACC6; } /* 4320N (6.1:1) */
+  /* card h2: céruléen pâle 32034 reads flat next to muted outremer gris on rubia —
+     jaune vif pops (5.2:1) and echoes h1 */
+  .post-card h2 { color: #F4BD48; } /* 4320W le jaune vif (5.2:1) */
+
+  /* card top edge — dark mode, 5 tones all ≥ 4.5:1 vs 32101 rouge rubia */
+  .post-list li:nth-child(5n+1) .post-card { border-top-color: #FFF1CE; } /* 32001 blanc (7.9:1) */
+  .post-list li:nth-child(5n+2) .post-card { border-top-color: #E2E7DC; } /* 32024 outremer gris (7.1:1) */
+  .post-list li:nth-child(5n+3) .post-card { border-top-color: #FADEC3; } /* 32123 terre sienne pâle (6.9:1) */
+  .post-list li:nth-child(5n+4) .post-card { border-top-color: #CEDE9F; } /* 32053 vert jaune clair (6.2:1) */
+  .post-list li:nth-child(5n)   .post-card { border-top-color: #F4BD48; } /* 4320W le jaune vif (5.2:1) */
 }
 
-/* Dark mode: Prism tokens remapped to Salubra 1959 accents,
-   readable on code bg terre sienne claire 59 (4320P) */
+/* Dark mode: Prism tokens remapped to Salubra accents,
+   readable on code bg 32123 terre sienne pâle */
 
 @media (prefers-color-scheme: dark) {
   code[class*='language-'],
   pre[class*='language-'] {
-    color: #080F15;          /* 4320E noir d'ivoire (12.9:1) */
+    color: #080F15;          /* 4320E noir d'ivoire (15.0:1) */
     background: var(--code-bg);
   }
   .token.comment,
   .token.prolog,
   .token.doctype,
   .token.cdata {
-    color: color-mix(in srgb, #69372B 60%, #F7CC9D); /* 4320D */
+    color: color-mix(in srgb, #69372B 60%, #FADEC3); /* 4320D */
   }
   .token.punctuation {
-    color: #333230;          /* 4320R ombre naturelle 59 (8.6:1) */
+    color: #333230;          /* 4320R ombre naturelle 59 (9.9:1) */
   }
   .token.keyword {
-    color: #0E2D58;          /* 4320T bleu outremer foncé (9.2:1) */
+    color: #0E2D58;          /* 4320T bleu outremer foncé (10.6:1) */
   }
   .token.string,
   .token.char,
   .token.attr-value {
-    color: #69372B;          /* 4320D terre sienne brûlée 59 (6.5:1) */
+    color: #69372B;          /* 4320D terre sienne brûlée 59 (7.5:1) */
   }
   .token.number,
   .token.boolean {
-    color: #6C2B3B;          /* 4320M le rubis (6.9:1) */
+    color: #6C2B3B;          /* 4320M le rubis (8.0:1) */
   }
   .token.function,
   .token.class-name {
-    color: #395A8E;          /* 4320K bleu outremer 59 (4.7:1) */
+    color: #395A8E;          /* 4320K bleu outremer 59 (5.4:1) */
   }
   .token.operator {
-    color: #A33A29;          /* 4320A rouge vermillon 59 */
+    color: #A33A29;          /* 4320A rouge vermillon 59 (5.1:1) */
     background: none;
   }
   .token.tag {
