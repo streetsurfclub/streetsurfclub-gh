@@ -9,7 +9,8 @@ import { PageAttributes } from './page.model';
   imports: [RouterOutlet, RouterLink, RouterLinkActive],
   template: `
     <header class="site-header">
-      <nav class="site-nav container">
+      <nav class="site-nav">
+      <div class="container nav-bar">
         <a routerLink="/" class="brand" [attr.aria-label]="settings?.title ?? 'StreetSurfClub'">
           <span class="brand-text">{{ settings?.title ?? 'StreetSurfClub' }}</span>
           @if (settings?.logo) {
@@ -45,6 +46,7 @@ import { PageAttributes } from './page.model';
         >
           &#9776;
         </button>
+      </div>
       </nav>
     </header>
     <nav id="mobile-nav" popover aria-label="Mobile Navigation">
