@@ -253,8 +253,7 @@ app-root {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: var(--band);       /* 32040 vert anglais — upper header strip is green */
-  padding-block: 8px;
+  /* no own surface — the full-width céruléen nav bar is the whole sticky header */
 }
 
 /* on céruléen nav: blanc 32001 = 5.1:1, outremer gris 32024 = 4.5:1, ocre 32060 = 4.1:1 (decorative dot) */
@@ -263,7 +262,7 @@ app-root {
 .site-header .nav-links a { color: var(--on-band); }
 .site-header .nav-links a:hover { color: #E2E7DC; } /* 32024 outremer gris (4.5:1) */
 
-/* nav = full-width céruléen bar inside the green header frame; content aligned via .container */
+/* nav = full-width céruléen bar (the whole sticky header); content aligned via .container */
 .site-nav {
   background: var(--band);   /* 32030 bleu céruléen 31 */
 }
@@ -275,6 +274,36 @@ app-root {
   row-gap: 0.5rem;
   gap: 1rem;
   padding-block: 12px;
+}
+
+/* >1024: inline menu centered in a FULL-WIDTH bar (not capped at the
+   page container), brand floats left (revealed on scroll).
+   Higher specificity than the base .site-nav .brand rule below. */
+@media (min-width: 1025px) {
+  .site-header .site-nav .nav-bar { position: relative; justify-content: center; max-width: none; padding-inline: 24px; }
+  .site-header .site-nav .brand {
+    position: absolute;
+    left: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-right: 0;
+  }
+}
+
+/* Scroll reveal: once the hero (with the big logo) has left the viewport, the
+   wordmark fades in at the brand spot. Pure CSS scroll-driven animation — without
+   support (or on pages without .hero) the wordmark just stays visible. */
+@supports (animation-timeline: view()) {
+  .hero { view-timeline-name: --hero; }
+  .site-header .brand-text {
+    animation: brand-reveal linear both;
+    animation-timeline: --hero;
+    animation-range: exit 0% exit 100%;
+  }
+  @keyframes brand-reveal {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
 }
 
 .site-nav .brand {
@@ -293,23 +322,24 @@ app-root {
 }
 
 /* Logo in the nav — wordmark, dark variant via <picture> media query.
-   Only visible on small viewports (<= 768px, same breakpoint as the
-   hamburger); desktop shows the text brand instead. */
+   Only visible at <= 1024px, same breakpoint as the
+   hamburger; larger viewports show the text brand instead. */
 .brand-picture {
   display: none;
 }
 .brand-logo {
   display: block;
-  height: 26px;
+  height: 52px;
   width: auto;
   max-width: 55vw;
 }
 
 .nav-links {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;      /* never two lines — hamburger kicks in ≤1024px instead */
   min-width: 0;
-  gap: 1.25rem;
+  gap: 1.2rem;
+  font-size: 1.2rem;        /* the one knob — inherited by all links */
   list-style: none;
   margin: 0;
   padding: 0;
@@ -318,7 +348,7 @@ app-root {
 .nav-links a {
   color: var(--nav-link);
   font-weight: 500;
-  font-size: 0.95rem;
+  white-space: nowrap;
   text-decoration: none;
 }
 
@@ -330,7 +360,6 @@ app-root {
 }
 
 .nav-links a.active {
-  font-weight: 600;
   text-decoration: underline;
   text-decoration-color: var(--highlight);
   text-decoration-thickness: 3px;
@@ -412,7 +441,22 @@ app-root {
   color: var(--strong-fg);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1400px) {
+  .nav-links {
+    gap: 1.1rem;
+    font-size: 1.0rem;
+  }
+}
+
+@media (max-width: 1200px) {
+  .nav-links {
+    gap: 1.0rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* ≤1024px: hamburger instead of the inline menu */
+@media (max-width: 1024px) {
   .nav-links {
     display: none;
   }
@@ -429,6 +473,11 @@ app-root {
   }
 }
 
+@media (max-width: 576px) {
+  .brand-logo {
+    height: 42px;
+  }
+}
 /* ── Hero band — bleu céruléen 32030, blanc text (5.1:1) ─────────────── */
 
 .hero {

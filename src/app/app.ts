@@ -12,7 +12,6 @@ import { PageAttributes } from './page.model';
       <nav class="site-nav">
       <div class="container nav-bar">
         <a routerLink="/" class="brand" [attr.aria-label]="settings?.title ?? 'StreetSurfClub'">
-          <span class="brand-text">{{ settings?.title ?? 'StreetSurfClub' }}</span>
           @if (settings?.logo) {
             <picture class="brand-picture">
               @if (settings?.logoDark) {
