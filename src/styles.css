@@ -2,8 +2,8 @@
 
 /* ── Tokens — Le Corbusier Salubra 1931 ONLY (43 tones, 32xxx, via
    lecorbusier-mcp; no 1959 tones mixed in). Theme: terre-sienne family +
-   bleu céruléen 32030 + gris — dark mode first: page 32120 terre sienne
-   brûlée 31; light page 32122 terre sienne claire 31. Any tone may serve any
+   bleu céruléen 32030 + gris — dark mode first: page 32130 terre d'ombre brûlée 31;
+   light page 32122 terre sienne claire 31. Any tone may serve any
    role, constrained only by WCAG — text ≥ 4.5:1 (large text ≥ 3:1), UI ≥ 3:1.
    Foregrounds picked with get_neighbor_colors mode "contrast" (year 1931)
    + WCAG ratio check ── */
@@ -50,24 +50,25 @@
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    /* dark page: 32120 terre sienne brûlée 31 — every fg below passes ≥ 4.5:1 (1931 only).
-       Headings get one hue family each: ocre / outremer / vert / rose / sienne */
-    --bg: #5D3833;           /* 32120 terre sienne brûlée 31 */
+    /* dark page: 32130 terre d'ombre brûlée 31 — every fg below passes ≥ 6.3:1 (1931 only,
+       picked via MCP get_neighbor_colors contrast year 1931).
+       Headings get one hue family each: ocre / cyan / green / rose / orange */
+    --bg: #47332C;           /* 32130 terre d'ombre brûlée 31 */
     --code-bg: #FADEC3;      /* 32123 terre sienne pâle */
-    --ink: #FFF1CE;          /* 32001 blanc (9.0:1) */
-    --h1: #F8D5B0;           /* 32060 ocre — warm gold (7.3:1) */
-    --h2: #B3C8CD;           /* 32022 outremer clair — blue (5.8:1) */
-    --h3: #CEDE9F;           /* 32053 vert jaune clair — green (7.0:1) */
-    --h4: #F7D6BD;           /* 32091 rose pâle — rose (7.4:1) */
-    --h5: #FADEC3;           /* 32123 terre sienne pâle — sienna (7.8:1) */
-    --muted: #E2E7DC;        /* 32024 outremer gris (8.0:1) */
-    --primary: #F8D5B0;      /* 32060 (7.3:1) */
-    --nav-link: #A1C977;     /* 32052 vert clair (5.4:1) — distinct hue from muted + h3 */
+    --ink: #FFF1CE;          /* 32001 blanc (10.5:1) */
+    --h1: #F8D5B0;           /* 32060 ocre (8.5:1) */
+    --h2: #CAD8CD;           /* 32034 céruléen pâle — cyan (8.0:1) */
+    --h3: #CEDE9F;           /* 32053 vert jaune clair — green (8.2:1) */
+    --h4: #F7D6BD;           /* 32091 rose pâle — rose (8.6:1) */
+    --h5: #F9DAC1;           /* 32082 orange pâle (8.9:1) */
+    --muted: #E2E7DC;        /* 32024 outremer gris (9.4:1) */
+    --primary: #FADEC3;      /* 32123 terre sienne pâle (9.2:1) */
+    --nav-link: #FADEC3;     /* 32123 (9.2:1) — distinct from muted */
     --accent: #366C8E;       /* 32030 bleu céruléen 31 — buttons */
     --on-accent: #FFF1CE;    /* 32001 on céruléen 31 (5.1:1) */
-    --accent-hover: #47332C; /* 32130 */
-    --on-accent-hover: #F8D5B0; /* 32060 on terre d'ombre brûlée 31 (8.5:1) */
-    --highlight: #CAD8CD;    /* 32034 céruléen pâle (6.8:1 — also safe as link hover) */
+    --accent-hover: #49443B; /* 32140 ombre naturelle 31 (bg would be invisible otherwise) */
+    --on-accent-hover: #F8D5B0; /* 32060 on ombre naturelle 31 (7.0:1) */
+    --highlight: #F9DAC1;    /* 32082 orange pâle (8.9:1 — also safe as link hover) */
     --strong-bg: #366C8E;    /* 32030 céruléen 31 */
     --strong-fg: #FFF1CE;    /* 32001 on céruléen 31 (5.1:1) */
     --sel-bg: #811C35;       /* 32100 rouge carmin — text selection */
@@ -253,8 +254,7 @@ app-root {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: var(--band);       /* 32040 vert anglais — upper header strip is green */
-  padding-block: 8px;
+  /* no own surface — the full-width céruléen nav bar is the whole sticky header */
 }
 
 /* on céruléen nav: blanc 32001 = 5.1:1, outremer gris 32024 = 4.5:1, ocre 32060 = 4.1:1 (decorative dot) */
@@ -263,7 +263,7 @@ app-root {
 .site-header .nav-links a { color: var(--on-band); }
 .site-header .nav-links a:hover { color: #E2E7DC; } /* 32024 outremer gris (4.5:1) */
 
-/* nav = full-width céruléen bar inside the green header frame; content aligned via .container */
+/* nav = full-width céruléen bar (the whole sticky header); content aligned via .container */
 .site-nav {
   background: var(--band);   /* 32030 bleu céruléen 31 */
 }
@@ -275,6 +275,36 @@ app-root {
   row-gap: 0.5rem;
   gap: 1rem;
   padding-block: 12px;
+}
+
+/* >1024: inline menu centered in a FULL-WIDTH bar (not capped at the
+   page container), brand floats left (revealed on scroll).
+   Higher specificity than the base .site-nav .brand rule below. */
+@media (min-width: 1025px) {
+  .site-header .site-nav .nav-bar { position: relative; justify-content: center; max-width: none; padding-inline: 24px; }
+  .site-header .site-nav .brand {
+    position: absolute;
+    left: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-right: 0;
+  }
+}
+
+/* Scroll reveal: once the hero (with the big logo) has left the viewport, the
+   wordmark fades in at the brand spot. Pure CSS scroll-driven animation — without
+   support (or on pages without .hero) the wordmark just stays visible. */
+@supports (animation-timeline: view()) {
+  .hero { view-timeline-name: --hero; }
+  .site-header .brand-text {
+    animation: brand-reveal linear both;
+    animation-timeline: --hero;
+    animation-range: exit 0% exit 100%;
+  }
+  @keyframes brand-reveal {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
 }
 
 .site-nav .brand {
@@ -293,23 +323,24 @@ app-root {
 }
 
 /* Logo in the nav — wordmark, dark variant via <picture> media query.
-   Only visible on small viewports (<= 768px, same breakpoint as the
-   hamburger); desktop shows the text brand instead. */
+   Only visible at <= 1024px, same breakpoint as the
+   hamburger; larger viewports show the text brand instead. */
 .brand-picture {
   display: none;
 }
 .brand-logo {
   display: block;
-  height: 26px;
+  height: 52px;
   width: auto;
   max-width: 55vw;
 }
 
 .nav-links {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;      /* never two lines — hamburger kicks in ≤1024px instead */
   min-width: 0;
-  gap: 1.25rem;
+  gap: 1.2rem;
+  font-size: 1.2rem;        /* the one knob — inherited by all links */
   list-style: none;
   margin: 0;
   padding: 0;
@@ -318,7 +349,7 @@ app-root {
 .nav-links a {
   color: var(--nav-link);
   font-weight: 500;
-  font-size: 0.95rem;
+  white-space: nowrap;
   text-decoration: none;
 }
 
@@ -330,11 +361,9 @@ app-root {
 }
 
 .nav-links a.active {
-  font-weight: 600;
   text-decoration: underline;
   text-decoration-color: var(--highlight);
   text-decoration-thickness: 3px;
-  text-underline-offset: 6px;
 }
 
 .menu-btn {
@@ -342,11 +371,11 @@ app-root {
   box-sizing: border-box;
   margin: 0;
   height: var(--control-h);
-  padding: 0 0.9rem;
-  font-size: 1.1rem;
+  /* padding: 0 0.8rem; */
+  font-size: 2.4rem;
   line-height: 1;
   background: none;
-  border: 1px solid color-mix(in srgb, #FFF1CE 45%, transparent); /* 32001 on céruléen header */
+  border: none; /* 1px solid color-mix(in srgb, #FFF1CE 45%, transparent); /* 32001 on céruléen header */
   border-radius: var(--radius);
   color: var(--on-band);
   cursor: pointer;
@@ -412,7 +441,22 @@ app-root {
   color: var(--strong-fg);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1400px) {
+  .nav-links {
+    gap: 1.1rem;
+    font-size: 1.0rem;
+  }
+}
+
+@media (max-width: 1200px) {
+  .nav-links {
+    gap: 1.0rem;
+    font-size: 0.9rem;
+  }
+}
+
+/* ≤1024px: hamburger instead of the inline menu */
+@media (max-width: 1024px) {
   .nav-links {
     display: none;
   }
@@ -429,6 +473,11 @@ app-root {
   }
 }
 
+@media (max-width: 576px) {
+  .brand-logo {
+    height: 42px;
+  }
+}
 /* ── Hero band — bleu céruléen 32030, blanc text (5.1:1) ─────────────── */
 
 .hero {
@@ -449,12 +498,6 @@ app-root {
   height: clamp(110px, 18vw, 180px);
   width: auto;
   max-width: min(92%, 560px);
-}
-
-.hero p {
-  color: var(--on-band);
-  margin: 0;
-  font-size: clamp(0.95rem, 0.9rem + 0.4vw, 1.0625rem);
 }
 
 /* ── Buttons — bleu céruléen 31 → terre d'ombre brûlée 31 on hover ────── */
@@ -716,20 +759,12 @@ a.page-link:hover {
   color: var(--primary);
 }
 
-.section-title {
-  margin: clamp(60px, 8vw, 100px) 0 25px;
-  padding-bottom: 6px;
-  width: fit-content;
-  border-bottom: 3px solid var(--highlight); /* 32090 / 32034 */
-  color: var(--h2);
-}
-
 /* ── Article (blog post / static page) ───────────────────────────────── */
 
 .post {
   max-width: 768px;
   margin-inline: auto;
-  padding: clamp(60px, 9vw, 120px) 12px;
+  padding: clamp(15px, 9vw, 30px) 12px;
 }
 
 /* article title in h1 color, solid */
@@ -860,16 +895,15 @@ a.page-link:hover {
 /* ── Dark mode extras ────────────────────────────────────────────────── */
 
 @media (prefers-color-scheme: dark) {
-  /* card h2: outremer clair 32022 reads flat next to muted outremer gris on sienna —
-     ocre 32060 pops (7.3:1) and echoes h1 */
-  .post-card h2 { color: #F8D5B0; } /* 32060 ocre (7.3:1) */
+  /* card h2: cyan 32034 reads flat next to muted outremer gris on brown — ocre 32060 pops */
+  .post-card h2 { color: #F8D5B0; } /* 32060 ocre (8.5:1) */
 
-  /* card top edge — dark mode, 5 tones all ≥ 4.5:1 vs 32120 terre sienne brûlée 31 */
-  .post-list li:nth-child(5n+1) .post-card { border-top-color: #FFF1CE; } /* 32001 blanc (9.0:1) */
-  .post-list li:nth-child(5n+2) .post-card { border-top-color: #E2E7DC; } /* 32024 outremer gris (8.0:1) */
-  .post-list li:nth-child(5n+3) .post-card { border-top-color: #FADEC3; } /* 32123 terre sienne pâle (7.8:1) */
-  .post-list li:nth-child(5n+4) .post-card { border-top-color: #CEDE9F; } /* 32053 vert jaune clair (7.0:1) */
-  .post-list li:nth-child(5n)   .post-card { border-top-color: #B3C8CD; } /* 32022 outremer clair (5.8:1) */
+  /* card top edge — dark mode, 5 tones all ≥ 4.5:1 vs 32130 terre d'ombre brûlée 31 */
+  .post-list li:nth-child(5n+1) .post-card { border-top-color: #FFF1CE; } /* 32001 blanc (10.5:1) */
+  .post-list li:nth-child(5n+2) .post-card { border-top-color: #E2E7DC; } /* 32024 outremer gris (9.4:1) */
+  .post-list li:nth-child(5n+3) .post-card { border-top-color: #FADEC3; } /* 32123 terre sienne pâle (9.2:1) */
+  .post-list li:nth-child(5n+4) .post-card { border-top-color: #F9DAC1; } /* 32082 orange pâle (8.9:1) */
+  .post-list li:nth-child(5n)   .post-card { border-top-color: #F7D6BD; } /* 32091 rose pâle (8.6:1) */
 }
 
 /* Dark mode: Prism tokens remapped to Salubra-1931 accents,
