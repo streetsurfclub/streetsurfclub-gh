@@ -8,7 +8,7 @@ description: Die Anfänge (1999–2005) Am 21. Juni 1999 gründeten Michi Portma
 
 Am 21. Juni 1999 gründeten Michi Portmann und Dani Klauser in Luzern den Streetsurfclub. Von Beginn an war der Verein eng mit Summit verbunden, einer Longboard-Firma aus Luzern.
 Summit entwickelte das Slick-Wheel, eine Rolle mit Alu-Kern und aufziehbarem Gummireifen, mit viel Grip und grossem Rollwiderstand. Damit trauten sich viele Leute steile Strassen hinunterzufahren. Das Skaten von Schweizer Passstrassen bei Vollmond wurde populär.
-Rund um den Club wuchs eine Community, die vor allem für ihre Anlässe bekannt wurde. Legendär waren die Firestarter im Holderchäppeli in Kriens. In aufwendigen Kostümen und auf getunten, verzierten Rollbrettern rollten die Teilnehmenden die Strasse hinunter, begleitet von reichlich Feuerwerk. Eine Jury bewertete den Stil von Fahrer und Gefährt als auch das Feuerwerk. Tichi holte den Titel gleich dreimal in Folge, 2003, 2004 und 2005. xx
+Rund um den Club wuchs eine Community, die vor allem für ihre Anlässe bekannt wurde. Legendär waren die Firestarter im Holderchäppeli in Kriens. In aufwendigen Kostümen und auf getunten, verzierten Rollbrettern rollten die Teilnehmenden die Strasse hinunter, begleitet von reichlich Feuerwerk. Eine Jury bewertete den Stil von Fahrer und Gefährt als auch das Feuerwerk. Tichi holte den Titel gleich dreimal in Folge, 2003, 2004 und 2005. 
 
 ![Geschichte](/streetsurfclub-gh/images/uploads/ad590115.jpg) ![Geschichte](/streetsurfclub-gh/images/uploads/c3b69802.jpg)
 
