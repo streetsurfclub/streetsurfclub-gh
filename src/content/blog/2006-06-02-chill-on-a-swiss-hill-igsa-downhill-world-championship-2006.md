@@ -3,6 +3,8 @@ title: "CHILL ON A SWISS HILL: IGSA Downhill World Championship 2006"
 slug: chill-on-a-swiss-hill-igsa-downhill-world-championship-2006
 description: .. Im Grischun!! Ja! Sooo geil. Dank Samy und seinen Jungs. Über 100 Fahrer sind bereits angemeldet in den Displinen Downhill Skateboarding
 coverImage: /streetsurfclub-gh/images/uploads/198349f0.png
+coverImageWidth: 725
+coverImageHeight: 1024
 publishedAt: 2006-06-02
 tags:
   - "Chill On A Swiss Hill"

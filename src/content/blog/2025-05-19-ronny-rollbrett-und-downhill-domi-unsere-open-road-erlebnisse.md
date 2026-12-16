@@ -3,6 +3,8 @@ title: Ronny-Rollbrett und Downhill-Domi, unsere Open Road Erlebnisse
 slug: ronny-rollbrett-und-downhill-domi-unsere-open-road-erlebnisse
 description: "Altbüron – Die WM-Strecke Am Samstag vor zwei Wochen, es regnete in Luzern... Doch in Altbüron war die Strasse trocken. Und nicht irgendeine Strasse:"
 coverImage: /streetsurfclub-gh/images/uploads/fd25412f.jpg
+coverImageWidth: 2207
+coverImageHeight: 3922
 publishedAt: 2025-05-19
 tags:
   - "Community"

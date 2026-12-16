@@ -3,6 +3,8 @@ title: Sunset'n'Surfskate
 slug: sunsetnsurfskate
 description: Dritte Woche Sommerzeit und endlich fand die erste Montags-Surfskate-Session statt! Auch wenn Lena noch in den Ferien ist und die offizielle Leitung
 coverImage: /streetsurfclub-gh/images/uploads/1fa2ac8c.jpg
+coverImageWidth: 1050
+coverImageHeight: 1600
 publishedAt: 2025-04-14
 tags:
   - "Anfänger"

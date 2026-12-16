@@ -3,6 +3,8 @@ title: "Zweite Premiere: SO WHAT presented in Thun"
 slug: zweite-premiere-so-what-presented-in-thun
 description: 2. Premiere? Widerspricht sich von selbst. SO WHAT! Es gibt ihn nochmals zu sehen. Im Grossformat. Mit Bier. Und Party.Looos. Alle auf, ins
 coverImage: /streetsurfclub-gh/images/uploads/87e67bd2.png
+coverImageWidth: 1000
+coverImageHeight: 700
 publishedAt: 2006-05-08
 tags:
   - "Event"

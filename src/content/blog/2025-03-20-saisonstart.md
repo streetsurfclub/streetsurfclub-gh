@@ -3,6 +3,8 @@ title: Saisonstart
 slug: saisonstart
 description: Der Winter liegt hinter uns, die Strassen sind wieder trocken und die Temperaturen steigen – perfekte Bedingungen, um endlich wieder mit dem
 coverImage: /streetsurfclub-gh/images/uploads/cdd6acec.jpg
+coverImageWidth: 3487
+coverImageHeight: 4881
 publishedAt: 2025-03-20
 tags:
   - "Anfänger"

@@ -3,6 +3,8 @@ title: "Start ins 2008: Oberalppass / Nätschen"
 slug: start-ins-2008-oberalppass-naetschen
 description: Ladies and Gentlemen – Das war wohl grossartig. Unglaublich Grossartig. Ein Pass von der Grösse (und damit ist nicht nur die Länge oder die Höhe
 coverImage: /streetsurfclub-gh/images/uploads/f98fad6b.jpg
+coverImageWidth: 400
+coverImageHeight: 300
 publishedAt: 2008-05-07
 tags:
   - "Abenteuer"

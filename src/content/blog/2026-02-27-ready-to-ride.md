@@ -3,6 +3,8 @@ title: Ready to Ride
 slug: ready-to-ride
 description: "Whuuuu-huuu! Das Warten hat bald ein Ende: Mit der Zeitumstellung kommen längere Abende, mehr Licht und endlich wieder wärmere Temperaturen. Wenn das"
 coverImage: /streetsurfclub-gh/images/uploads/99f249ad.jpg
+coverImageWidth: 1541
+coverImageHeight: 993
 publishedAt: 2026-02-27
 tags:
   - "Community"

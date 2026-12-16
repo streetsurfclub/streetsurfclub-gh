@@ -21,6 +21,8 @@ export const POSTS_PER_PAGE = 12;
               <img
                 [src]="post.attributes.coverImage"
                 [alt]="post.attributes.title"
+                [attr.width]="post.attributes.coverImageWidth"
+                [attr.height]="post.attributes.coverImageHeight"
                 loading="lazy"
                 decoding="async"
               />

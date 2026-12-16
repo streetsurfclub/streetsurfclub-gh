@@ -3,6 +3,8 @@ title: Bald im Fernsehen
 slug: bald-im-fernsehen
 description: Am Dienstag besuchte TeleZüri (CH Media) den Streetsurfclub am Dienstagscruise, zufälligerweise genau am 27 Jahre Jubiläum. Und es war wirklich
 coverImage: /streetsurfclub-gh/images/uploads/5c109725.jpeg
+coverImageWidth: 1208
+coverImageHeight: 796
 publishedAt: 2026-07-23
 tags:
   - "Dienstags-Cruise"

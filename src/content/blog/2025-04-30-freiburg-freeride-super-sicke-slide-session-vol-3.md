@@ -3,6 +3,8 @@ title: Freiburg Freeride, Super Sicke Slide Session Vol. 3
 slug: freiburg-freeride-super-sicke-slide-session-vol-3
 description: Am Freitagabend machten sich Benno, Nik und Domi auf den Weg nach Freiburg im Breisgau. Mit guter 80er-Jahre-Musik und voller Vorfreude erreichten
 coverImage: /streetsurfclub-gh/images/uploads/cbbb26ea.jpg
+coverImageWidth: 1600
+coverImageHeight: 1067
 publishedAt: 2025-04-30
 tags:
   - "Community"

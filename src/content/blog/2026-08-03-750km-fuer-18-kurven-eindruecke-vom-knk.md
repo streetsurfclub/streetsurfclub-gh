@@ -3,6 +3,8 @@ title: 750km für 18 Kurven, Eindrücke vom KNK
 slug: 750km-fuer-18-kurven-eindruecke-vom-knk
 description: Die Anreise war lang, 750 km, rund 10–12 Stunden im Auto. Danach aber endlich am KNK, ein legendäres Skateevent in Slowenien. Die Strasse dort hat 18
 coverImage: /streetsurfclub-gh/images/uploads/c6e07c49.jpg
+coverImageWidth: 1067
+coverImageHeight: 1600
 publishedAt: 2026-08-03
 tags:
   - "Community"

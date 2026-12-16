@@ -3,6 +3,8 @@ title: Auftakt zur Skatesaison - Werkstattführung bei Rocket
 slug: auftakt-zur-skatesaison-werkstattfuehrung-bei-rocket
 description: Werkstattführung mit HerzblutIn Steinen angekommen, wurden wir herzlich von Dani, dem Gründer von Rocket, und seiner Frau Patrizia, die ebenfalls bei
 coverImage: /streetsurfclub-gh/images/uploads/071c7ea3.jpg
+coverImageWidth: 3840
+coverImageHeight: 2160
 publishedAt: 2025-03-26
 tags:
   - "Ausrüstung"

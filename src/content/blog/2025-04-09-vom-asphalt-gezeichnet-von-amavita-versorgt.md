@@ -3,6 +3,8 @@ title: Vom Asphalt gezeichnet, von Amavita versorgt
 slug: vom-asphalt-gezeichnet-von-amavita-versorgt
 description: "Die erste offizielle Mittwochs-Slide-Session ging direkt mit einem Highlight los: Ein riesiges Danke an die Amavita Apotheke Schönbühl, die uns ein"
 coverImage: /streetsurfclub-gh/images/uploads/16f175e3.jpg
+coverImageWidth: 2322
+coverImageHeight: 3005
 publishedAt: 2025-04-09
 tags:
   - "Anfänger"

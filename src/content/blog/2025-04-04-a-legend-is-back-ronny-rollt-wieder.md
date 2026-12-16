@@ -3,6 +3,8 @@ title: A LEGEND IS BACK - Ronny rollt wieder
 slug: a-legend-is-back-ronny-rollt-wieder
 description: "Er ist ehrgeizig, hochmotiviert, professionell – und total Crazy: Ronny Rollbrett, der charismatische Eventzeremonienleiter des Streetsurfclubs,"
 coverImage: /streetsurfclub-gh/images/uploads/23775b33.jpg
+coverImageWidth: 971
+coverImageHeight: 1439
 publishedAt: 2025-04-04
 tags:
   - "Comeback"

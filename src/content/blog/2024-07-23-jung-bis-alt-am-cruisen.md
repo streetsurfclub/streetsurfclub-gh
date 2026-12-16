@@ -3,6 +3,8 @@ title: Jung bis Alt am Cruisen
 slug: jung-bis-alt-am-cruisen
 description: Ob ehemaliger Präsident Dario, Ex-Strassenraudi Christian, Propagandaminister und Webseitenguru Linus mit seiner Tochter Leyla, die bald mit den
 coverImage: /streetsurfclub-gh/images/uploads/88c496d7.jpg
+coverImageWidth: 2924
+coverImageHeight: 1949
 publishedAt: 2024-07-23
 tags:
   - "Abendrunde"

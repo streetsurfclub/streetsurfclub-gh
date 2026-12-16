@@ -3,6 +3,8 @@ title: "FireStarter 2008: Dokument für die Nachwelt"
 slug: firestarter-2008-dokument-fuer-die-nachwelt
 description: Es ist vielleicht bekannt, dass der Entwurf einiger der grossartigsten Bauten dieser Welt auf Servietten entstanden. Von Architekten im
 coverImage: /streetsurfclub-gh/images/uploads/f0eb6e11.png
+coverImageWidth: 296
+coverImageHeight: 249
 publishedAt: 2008-08-21
 tags:
   - "Community"

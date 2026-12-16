@@ -3,6 +3,8 @@ title: "StreetSurfClub: GV"
 slug: streetsurfclub-gv
 description: "Wie bereits vor einem Monat vorgesehen, findet dieses Wochenende die StreetSurfClub- Herbst- GV statt. Am Samstag, 03.November, 19:00 Uhr geht’s los"
 coverImage: /streetsurfclub-gh/images/uploads/8dff00ba.jpg
+coverImageWidth: 267
+coverImageHeight: 400
 publishedAt: 2007-10-30
 tags:
   - "Austausch"
