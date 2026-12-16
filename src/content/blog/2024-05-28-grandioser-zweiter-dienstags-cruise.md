@@ -3,6 +3,8 @@ title: Grandioser zweiter Dienstags-Cruise
 slug: grandioser-zweiter-dienstags-cruise
 description: Schon bevor wir überhaupt von der Allmend los gingen, konnte Dominik zwei neue Cruiser-Chat-Mitglieder anwerben. Danach ging es mit dem Bus ins
 coverImage: /streetsurfclub-gh/images/uploads/8d717c4f.jpg
+coverImageWidth: 1836
+coverImageHeight: 2965
 publishedAt: 2024-05-28
 tags:
   - "Anfänger"

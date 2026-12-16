@@ -3,6 +3,8 @@ title: Skater of the Month, ein harter Kampf
 slug: skater-of-the-month-ein-harter-kampf
 description: Leider hats ja im Monat Juni kein Hoshi in die Rubrik „Skater of The Month“ geschafft. Das Duell Stebe vs. Strassenmarkierungspfosten in einer
 coverImage: /streetsurfclub-gh/images/uploads/c3f59b0c.jpg
+coverImageWidth: 400
+coverImageHeight: 300
 publishedAt: 2008-07-11
 tags:
   - "Community"

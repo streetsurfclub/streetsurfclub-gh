@@ -3,6 +3,8 @@ title: Regierungswechsel
 slug: regierungswechsel
 description: Der Olymp, den es zu bezwingen gibt in der Welt der StreetSurfer, ist bekanntermassen der Titel des Skater des Monats. Bisher haben das nur wenige
 coverImage: /streetsurfclub-gh/images/uploads/f75b1b29.jpg
+coverImageWidth: 400
+coverImageHeight: 285
 publishedAt: 2008-06-08
 tags:
   - "Community"

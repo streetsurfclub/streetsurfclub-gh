@@ -3,6 +3,8 @@ title: "Chriensi BBQ 2007: Smoking Feet"
 slug: chriensi-bbq-2007-smoking-feet
 description: Was macht man als Mutter wenn der 17 jährige Sohnemann lieber Skate- Schuhe tragen will statt die soeben teuer erworbenen HipHop Schuhe? - Man geht
 coverImage: /streetsurfclub-gh/images/uploads/d0b30fb5.jpg
+coverImageWidth: 300
+coverImageHeight: 400
 publishedAt: 2007-05-22
 tags:
   - "Bericht"

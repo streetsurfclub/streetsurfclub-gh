@@ -3,6 +3,8 @@ title: Downhillen in Dallenwil
 slug: downhillen-in-dallenwil
 description: "Der Samstag in Dallenwil war schlicht fabelhaft. Früh am Morgen gestartet und bis in den späten Nachmittag fast durchgehend auf dem Board. Mit dabei:"
 coverImage: /streetsurfclub-gh/images/uploads/4fddc285.jpg
+coverImageWidth: 1600
+coverImageHeight: 1084
 publishedAt: 2026-04-16
 tags:
   - "Abenteuer"

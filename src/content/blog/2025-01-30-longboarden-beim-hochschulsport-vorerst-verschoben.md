@@ -3,6 +3,8 @@ title: Longboarden beim Hochschulsport – vorerst verschoben
 slug: longboarden-beim-hochschulsport-vorerst-verschoben
 description: Leider haben wir schlechte Neuigkeiten für alle, die sich auf das Longboard-Angebot im Rahmen des Hochschulsports gefreut haben. Die Idee, dass die
 coverImage: /streetsurfclub-gh/images/uploads/a67bdb22.png
+coverImageWidth: 528
+coverImageHeight: 260
 publishedAt: 2025-01-30
 tags:
   - "Austausch"

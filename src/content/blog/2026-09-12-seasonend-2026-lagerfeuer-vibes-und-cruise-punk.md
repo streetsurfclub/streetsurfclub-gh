@@ -3,6 +3,8 @@ title: Seasonend 2026, Lagerfeuer-Vibes und Cruise-Punk
 slug: seasonend-2026-lagerfeuer-vibes-und-cruise-punk
 description: Das Seasonend Fest startete um 17.00 Uhr im Pumptrack Emmen, wo die letzten warmen Stunden des Tages voll ausgekostet wurden. Solange es hell war,
 coverImage: /streetsurfclub-gh/images/uploads/2f1c47f0.jpg
+coverImageWidth: 480
+coverImageHeight: 640
 publishedAt: 2026-09-12
 draft: false
 ---

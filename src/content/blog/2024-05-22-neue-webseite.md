@@ -3,6 +3,8 @@ title: Neue Webseite!
 slug: neue-webseite
 description: Nun ist es soweit, wir verabschieden uns von der provisorischen Google-Blogger Webseite und steigen auf die neue, mit viel Liebe eingerichteten
 coverImage: /streetsurfclub-gh/images/uploads/c6eb22ec.png
+coverImageWidth: 623
+coverImageHeight: 935
 publishedAt: 2024-05-22
 tags:
   - "Community"

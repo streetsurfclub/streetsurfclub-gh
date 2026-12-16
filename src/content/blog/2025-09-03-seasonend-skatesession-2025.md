@@ -3,6 +3,8 @@ title: Seasonend-Skatesession 2025
 slug: seasonend-skatesession-2025
 description: Der Sommer neigt sich dem Ende zu, und wir wollen ihn mit euch gebührend verabschieden! Am Samstag, 20. September 2025, treffen wir uns von 14.00 bis
 coverImage: /streetsurfclub-gh/images/uploads/6005d11e.jpg
+coverImageWidth: 427
+coverImageHeight: 640
 publishedAt: 2025-09-03
 tags:
   - "Anfänger"

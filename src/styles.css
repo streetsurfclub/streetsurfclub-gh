@@ -549,10 +549,10 @@ li[class^="tag-"] {
   margin-bottom: 5px;
 }
 
-/* Skip rendering off-screen cards — huge win with many posts, pure CSS. */
+/* NOTE: no content-visibility here — inside CSS columns it makes the browser
+   rebalance column heights whenever a card enters/leaves the viewport
+   (placeholder size ≠ real size), so every card visibly jumps ("render-loop"). */
 .post-card {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 380px;
   /* card border + bold accent top edge, rotating through Salubra accents */
   border: 1px solid var(--line);
   border-radius: var(--radius);

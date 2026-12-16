@@ -3,6 +3,8 @@ title: Generalversammlung 2025
 slug: generalversammlung-2025
 description: Die Generalversammlung des Streetsurfclubs war ein voller Erfolg. 20 von unseren 26 Aktivmitgliedern waren anwesend. Den Abend verbrachten wir wie
 coverImage: /streetsurfclub-gh/images/uploads/19f7c978.jpg
+coverImageWidth: 5152
+coverImageHeight: 2909
 publishedAt: 2025-11-09
 tags:
   - "Austausch"

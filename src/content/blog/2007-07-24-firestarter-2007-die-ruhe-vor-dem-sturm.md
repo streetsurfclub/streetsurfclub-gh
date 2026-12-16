@@ -3,6 +3,8 @@ title: "FireStarter 2007 :: Die Ruhe vor dem Sturm"
 slug: firestarter-2007-die-ruhe-vor-dem-sturm
 description: "Die Zeit der Brandstifter, Pyromanen und anderen Psychopathen ist wieder gekommen: Am Di, 31.Juli, leuchtet unser Hausberg wieder in den Farben der"
 coverImage: /streetsurfclub-gh/images/uploads/bc5371d3.jpg
+coverImageWidth: 300
+coverImageHeight: 400
 publishedAt: 2007-07-24
 tags:
   - "Downhill"

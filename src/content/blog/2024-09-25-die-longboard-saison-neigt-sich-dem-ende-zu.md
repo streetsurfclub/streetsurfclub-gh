@@ -3,6 +3,8 @@ title: Die Longboard-Saison neigt sich dem Ende zu...
 slug: die-longboard-saison-neigt-sich-dem-ende-zu
 description: Am Dienstag wird es nun schon beim ersten Run dunkel und die Teilnehmerzahl nimmt ab...Die Strassen sind vermehrt nass und in dicken Kleider
 coverImage: /streetsurfclub-gh/images/uploads/bdebc750.jpeg
+coverImageWidth: 6574
+coverImageHeight: 4383
 publishedAt: 2024-09-25
 tags:
   - "Community"

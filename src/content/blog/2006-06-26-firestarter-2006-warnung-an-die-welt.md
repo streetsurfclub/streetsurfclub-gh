@@ -3,6 +3,8 @@ title: "FireStarter 2006: Warnung an die Welt"
 slug: firestarter-2006-warnung-an-die-welt
 description: "So. Es ist wider soweit. Das warten hat ein Ende. Das Licht am Ende des Tunnels ist in Sicht: Grelles Licht. Feuerwerk? Jaaaaaaa! Der Firestarter"
 coverImage: /streetsurfclub-gh/images/uploads/a2613d0c.png
+coverImageWidth: 1012
+coverImageHeight: 555
 publishedAt: 2006-06-26
 tags:
   - "Downhill"
