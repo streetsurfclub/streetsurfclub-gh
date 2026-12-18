@@ -97,7 +97,12 @@ export class App {
   readonly year = new Date().getFullYear();
   readonly pages = injectContentFiles<PageAttributes>((file) =>
     file.filename.includes('src/content/pages/'),
-  ).sort((a, b) => a.attributes.title.localeCompare(b.attributes.title));
+  ).sort(
+    (a, b) =>
+      (a.attributes.order ?? Number.MAX_SAFE_INTEGER) -
+        (b.attributes.order ?? Number.MAX_SAFE_INTEGER) ||
+      a.attributes.title.localeCompare(b.attributes.title),
+  );
 
   closeMenu() {
     document.getElementById('mobile-nav')?.hidePopover?.();

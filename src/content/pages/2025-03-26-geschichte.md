@@ -1,6 +1,7 @@
 ---
 title: Geschichte
 slug: geschichte
+order: 2
 description: Die Anfänge (1999–2005) Am 21. Juni 1999 gründeten Michi Portmann und Dani Klauser in Luzern den Streetsurfclub. Von Beginn an war der Verein eng mit
 ---
 
