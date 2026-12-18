@@ -2,7 +2,7 @@
 title: "GV 2026: Lange diskutiert und viel erreicht"
 slug: gv-2026-lange-diskutiert-und-viel-erreicht
 description: Auch dieses Jahr trafen wir uns zur Generalversammlung in der Teiggi. Die Sitzung dauerte zwar etwas länger, dafür gehen wir mit einem klaren Plan
-coverImage: /streetsurfclub-gh/images/uploads/099c80be.jpg
+coverImage: /images/uploads/099c80be.jpg
 coverImageWidth: 1600
 coverImageHeight: 1200
 publishedAt: 2026-11-14

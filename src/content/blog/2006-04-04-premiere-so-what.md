@@ -2,7 +2,7 @@
 title: "Premiere: SO WHAT"
 slug: premiere-so-what
 description: SO WHAT! Sagten sich Panchowood nach ihrem letzten Streifen, wenn alle so viel Freude haben, setzten wir uns weiter hinters Objektiv und verbringen
-coverImage: /streetsurfclub-gh/images/uploads/43386988.png
+coverImage: /images/uploads/43386988.png
 coverImageWidth: 284
 coverImageHeight: 400
 publishedAt: 2006-04-04

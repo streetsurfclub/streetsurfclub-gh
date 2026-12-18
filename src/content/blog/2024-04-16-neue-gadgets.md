@@ -2,7 +2,7 @@
 title: Neue Gadgets
 slug: neue-gadgets
 description: Nach langem Warten sind nun endlich die Sticker mit dem Vereinslogo geliefert worden. Wir freuen uns nun diese zu verteilen. Ebenfalls neu in unserem
-coverImage: /streetsurfclub-gh/images/uploads/a0734466.jpg
+coverImage: /images/uploads/a0734466.jpg
 coverImageWidth: 400
 coverImageHeight: 250
 publishedAt: 2024-04-16

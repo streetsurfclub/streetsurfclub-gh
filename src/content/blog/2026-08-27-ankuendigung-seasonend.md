@@ -2,7 +2,7 @@
 title: Ankündigung Seasonend
 slug: ankuendigung-seasonend
 description: Es wird immer früher dunkel und der Herbst steht vor der Tür. Um den Sommer gemeinsam mit der Streetsurfclub Community ausklingen zu lassen, feiern
-coverImage: /streetsurfclub-gh/images/uploads/b4a27ffc.png
+coverImage: /images/uploads/b4a27ffc.png
 coverImageWidth: 1080
 coverImageHeight: 1350
 publishedAt: 2026-08-27

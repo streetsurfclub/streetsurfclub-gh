@@ -2,7 +2,7 @@
 title: Back on Track – Weekly Cruise Vibes
 slug: back-on-track-weekly-cruise-vibes
 description: Endlich wieder Dienstag, endlich wieder Cruisen! Nach zwei verregneten Wochen konnten wir endlich wieder gemeinsam auf die Strasse. Und wie! Mit 15
-coverImage: /streetsurfclub-gh/images/uploads/3438d89d.jpg
+coverImage: /images/uploads/3438d89d.jpg
 coverImageWidth: 3284
 coverImageHeight: 2105
 publishedAt: 2025-05-28

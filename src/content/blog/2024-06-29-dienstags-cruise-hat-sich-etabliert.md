@@ -2,7 +2,7 @@
 title: Dienstags-Cruise hat sich etabliert
 slug: dienstags-cruise-hat-sich-etabliert
 description: Auch wenn während der Testphase das Cruisen am Dienstag Abend häufig wetterbedingt abgesagt werden musste, ist die Nachfrage trotzdem unerwartet
-coverImage: /streetsurfclub-gh/images/uploads/145d945b.jpg
+coverImage: /images/uploads/145d945b.jpg
 coverImageWidth: 5436
 coverImageHeight: 3624
 publishedAt: 2024-06-29

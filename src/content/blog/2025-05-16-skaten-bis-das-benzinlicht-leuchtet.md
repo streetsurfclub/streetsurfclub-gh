@@ -2,7 +2,7 @@
 title: Skaten bis das Benzinlicht leuchtet
 slug: skaten-bis-das-benzinlicht-leuchtet
 description: "Geplant zu fünft, geskatet zu dritt. Manchmal kommt es eben anders... Ein Klassiker stand schon viel zu lange auf unserer Liste: die berüchtigte"
-coverImage: /streetsurfclub-gh/images/uploads/61458bf9.jpg
+coverImage: /images/uploads/61458bf9.jpg
 coverImageWidth: 3331
 coverImageHeight: 4664
 publishedAt: 2025-05-16

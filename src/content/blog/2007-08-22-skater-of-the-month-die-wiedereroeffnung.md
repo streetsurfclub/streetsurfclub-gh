@@ -2,7 +2,7 @@
 title: "Skater of the Month: Die Wiedereröffnung"
 slug: skater-of-the-month-die-wiedereroeffnung
 description: Alte StreetSurfClub- Hasen werden sie bestimmt schon lange vermisst haben – Die Rubrik ‚Skater Of The Month’ – Die Hall of Fame des Sommer –
-coverImage: /streetsurfclub-gh/images/uploads/beac6eb2.jpg
+coverImage: /images/uploads/beac6eb2.jpg
 coverImageWidth: 400
 coverImageHeight: 300
 publishedAt: 2007-08-22

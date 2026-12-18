@@ -5,7 +5,7 @@ order: 4
 description: Longboarding – die Kunst des Asphaltsurfens Die Vielseitigkeit des Sportes ist enorm. Nebst dem klassischen Cruisen, was viele Leute mit Longboarden
 ---
 
-![Longboard Disziplinen](/streetsurfclub-gh/images/uploads/d4f3c807.jpg)
+![Longboard Disziplinen](/images/uploads/d4f3c807.jpg)
 
 ### Longboarding – die Kunst des Asphaltsurfens
 

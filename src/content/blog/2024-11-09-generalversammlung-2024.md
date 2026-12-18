@@ -2,7 +2,7 @@
 title: Generalversammlung 2024
 slug: generalversammlung-2024
 description: Am 8. November 2024 fand unsere GV in der Teiggi in Kriens statt. Dank Marco hatten wir dieses wunderbare Lokal zur Verfügung, das alles bot was wir
-coverImage: /streetsurfclub-gh/images/uploads/3493181a.jpg
+coverImage: /images/uploads/3493181a.jpg
 coverImageWidth: 4149
 coverImageHeight: 6224
 publishedAt: 2024-11-09

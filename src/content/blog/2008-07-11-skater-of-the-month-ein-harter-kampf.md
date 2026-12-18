@@ -2,7 +2,7 @@
 title: Skater of the Month, ein harter Kampf
 slug: skater-of-the-month-ein-harter-kampf
 description: Leider hats ja im Monat Juni kein Hoshi in die Rubrik „Skater of The Month“ geschafft. Das Duell Stebe vs. Strassenmarkierungspfosten in einer
-coverImage: /streetsurfclub-gh/images/uploads/c3f59b0c.jpg
+coverImage: /images/uploads/c3f59b0c.jpg
 coverImageWidth: 400
 coverImageHeight: 300
 publishedAt: 2008-07-11
@@ -33,7 +33,7 @@ Das Beste ist, dass diese Story in ihrer zeitlichen Abfolge an die des Büssli S
 
 Die ersten 2 Skater jagen an den Bullen vorbei. Nix wie weg. Die nächsten paar werden aufgehalten. Einige haben grösste Mühe rechtzeitig anzuhalten. „Könnt ihr überhaupt bremsen?“ fragt Frau Polizei. „Klar doch!“ Da kommt der Büssli – Saimen und legt einen Muster – Slide hin. „Sehen sie? So geht das“ Meint der Prpaganda- Minister. In diesem Moment kommt der Gü über die besagte Brücke geschossen, sieht die Menschenansammlung und die Bullen und erschrickt dermassen, dass er einen klassischen Taucher hinlegt. Päng. Praktisch vor die Ordnungshüter – Flossen. „Ahh – Ja? So geht das?“ fragt Frau Polizei, sichtlich geschockt, doch nach ein paar belehrenden Worten liess sie die grölende Truppe springen. Auch beim Gü ging zum Glück nur Material in den Eimer..
 
-![Skater of the Month, ein harter Kampf](/streetsurfclub-gh/images/uploads/ff8f5610.jpg)Wenn so weitergeht, werden die beiden wohl eine Art Stichwahl machen um den Titel des Skater des Monats.
+![Skater of the Month, ein harter Kampf](/images/uploads/ff8f5610.jpg)Wenn so weitergeht, werden die beiden wohl eine Art Stichwahl machen um den Titel des Skater des Monats.
 
 Iiiihhhhh ha!
 11/07/08 By LiniKid

@@ -2,7 +2,7 @@
 title: Speed, Sun, Slides - Sornetan Vibes
 slug: speed-sun-slides-sornetan-vibes
 description: Beim Sornetan Weekend waren Ronny, Damian und Domi vom Streetsurfclub am Start, ebenso bekannte Gesichter wie Nevio, David, Aki oder Nino. Das Event
-coverImage: /streetsurfclub-gh/images/uploads/23d88bb3.jpg
+coverImage: /images/uploads/23d88bb3.jpg
 coverImageWidth: 5760
 coverImageHeight: 3840
 publishedAt: 2025-07-18

@@ -2,7 +2,7 @@
 title: Projekt Cruisergruppe
 slug: projekt-cruisergruppe
 description: Der Streetsurfclub ist ein Verein für alle Longboard-interessierten Leute. Auch wenn wir momentan hauptsächlich Downhill- und Freeride-fokussierte
-coverImage: /streetsurfclub-gh/images/uploads/12399665.png
+coverImage: /images/uploads/12399665.png
 coverImageWidth: 1080
 coverImageHeight: 935
 publishedAt: 2024-04-26

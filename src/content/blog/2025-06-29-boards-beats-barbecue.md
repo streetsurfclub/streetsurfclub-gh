@@ -2,7 +2,7 @@
 title: Boards, Beats & Barbecue
 slug: boards-beats-barbecue
 description: Was für ein Tag! Über 30 Grad, strahlender Sonnenschein und Summervibes. Ideal für unser Sommerfest!Am Vormittag starteten die Aufbauarbeiten. Mit
-coverImage: /streetsurfclub-gh/images/uploads/de8fa850.jpg
+coverImage: /images/uploads/de8fa850.jpg
 coverImageWidth: 4772
 coverImageHeight: 3032
 publishedAt: 2025-06-29

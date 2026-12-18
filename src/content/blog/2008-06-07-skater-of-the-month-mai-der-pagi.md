@@ -2,7 +2,7 @@
 title: "Skater of The Month Mai: Der Pagi"
 slug: skater-of-the-month-mai-der-pagi
 description: Die Rubrik „Skater of the Month“ unter „Club“ wurde oft totgeglaubt. Dies obwohl es ja eigentlich fast täglich irgendwelche Heldentaten unserer
-coverImage: /streetsurfclub-gh/images/uploads/db9026b3.jpg
+coverImage: /images/uploads/db9026b3.jpg
 coverImageWidth: 400
 coverImageHeight: 267
 publishedAt: 2008-06-07

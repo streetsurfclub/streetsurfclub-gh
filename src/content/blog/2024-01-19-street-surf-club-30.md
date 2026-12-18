@@ -2,7 +2,7 @@
 title: Street Surf Club 3.0
 slug: street-surf-club-30
 description: Der tod-geglaubte Streetsurfclub wurde wieder zum Leben erweckt! Wir wollen die Longboardszene Luzern vorantreiben und ein Skate-Event in der
-coverImage: /streetsurfclub-gh/images/uploads/c4439fbf.jpeg
+coverImage: /images/uploads/c4439fbf.jpeg
 coverImageWidth: 6574
 coverImageHeight: 4383
 publishedAt: 2024-01-19

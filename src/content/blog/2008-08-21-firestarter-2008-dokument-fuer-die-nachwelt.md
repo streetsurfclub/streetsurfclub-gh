@@ -2,7 +2,7 @@
 title: "FireStarter 2008: Dokument für die Nachwelt"
 slug: firestarter-2008-dokument-fuer-die-nachwelt
 description: Es ist vielleicht bekannt, dass der Entwurf einiger der grossartigsten Bauten dieser Welt auf Servietten entstanden. Von Architekten im
-coverImage: /streetsurfclub-gh/images/uploads/f0eb6e11.png
+coverImage: /images/uploads/f0eb6e11.png
 coverImageWidth: 296
 coverImageHeight: 249
 publishedAt: 2008-08-21
@@ -22,7 +22,7 @@ Es ist vielleicht bekannt, dass der Entwurf einiger der grossartigsten Bauten di
 Peace Let It Burn Firestarter No 1
 21/08/08 By LiniKid
 
-![FireStarter 2008: Dokument für die Nachwelt](/streetsurfclub-gh/images/uploads/f059b342.jpg)
+![FireStarter 2008: Dokument für die Nachwelt](/images/uploads/f059b342.jpg)
 
 **live! Wasn hier los? Echt fett**
 

@@ -2,7 +2,7 @@
 title: "Firestarter 2008: Ab in die Legalität"
 slug: firestarter-2008-ab-in-die-legalitaet
 description: Dass man für Events teilweise Bewilligungen braucht ist jedem bekannt. Dass man nicht immer weiss, ob man eine Bewilligung bekommt, kann man als
-coverImage: /streetsurfclub-gh/images/uploads/dd83fd5a.jpg
+coverImage: /images/uploads/dd83fd5a.jpg
 coverImageWidth: 400
 coverImageHeight: 267
 publishedAt: 2008-07-30

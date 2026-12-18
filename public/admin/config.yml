@@ -9,7 +9,7 @@ backend:
 local_backend: true
 
 media_folder: public/images/uploads
-public_folder: /streetsurfclub-gh/images/uploads
+public_folder: /images/uploads
 
 publish_mode: simple
 

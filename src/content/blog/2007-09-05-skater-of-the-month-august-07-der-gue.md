@@ -2,7 +2,7 @@
 title: "Skater of the Month August 07: Der Gü"
 slug: skater-of-the-month-august-07-der-gue
 description: "Der Skater des Monats Juni ist wieder zuoberst auf den Olymp der Weisen geklettert:Der Gü entdeckt zu vorgeschrittener Stunde beim Partyzelt am"
-coverImage: /streetsurfclub-gh/images/uploads/20dd199b.jpg
+coverImage: /images/uploads/20dd199b.jpg
 coverImageWidth: 400
 coverImageHeight: 302
 publishedAt: 2007-09-05

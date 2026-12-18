@@ -2,7 +2,7 @@
 title: Beginner-Slide-Session
 slug: beginner-slide-session
 description: Wir planen eine Beginner-Slide-Session für alle, die den Einstieg ins Sliden machen wollen. Geplant ist der Freitagabend am 1. Mai, bei schlechtem
-coverImage: /streetsurfclub-gh/images/uploads/8594ed98.png
+coverImage: /images/uploads/8594ed98.png
 coverImageWidth: 1023
 coverImageHeight: 1537
 publishedAt: 2026-04-23
