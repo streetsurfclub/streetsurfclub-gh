@@ -2,7 +2,7 @@
 title: "Vollmond: Saisonstart der Nachtsurfer"
 slug: vollmond-saisonstart-der-nachtsurfer
 description: Was ist besser als mit den Jungs in Basel zu sein während der Euro, wenn alles holländisch und russisch spricht? Mit den StreetSurf- Ladies in den
-coverImage: /streetsurfclub-gh/images/uploads/454d1d91.jpg
+coverImage: /images/uploads/454d1d91.jpg
 coverImageWidth: 400
 coverImageHeight: 295
 publishedAt: 2008-07-25

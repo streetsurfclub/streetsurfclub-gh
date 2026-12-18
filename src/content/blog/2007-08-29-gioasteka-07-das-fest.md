@@ -2,7 +2,7 @@
 title: "Gioasteka 07: Das Fest"
 slug: gioasteka-07-das-fest
 description: Gioasteka. 'Bitte recht steil nach unten' heisst das im Locarnesi Slang. Dieser Wunsch wurde erhört. Die Group hat ganze Arbeit geleistet- Alles war
-coverImage: /streetsurfclub-gh/images/uploads/871e13ac.jpg
+coverImage: /images/uploads/871e13ac.jpg
 coverImageWidth: 400
 coverImageHeight: 286
 publishedAt: 2007-08-29

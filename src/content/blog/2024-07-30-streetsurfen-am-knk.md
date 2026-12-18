@@ -2,7 +2,7 @@
 title: Streetsurfen am KNK
 slug: streetsurfen-am-knk
 description: Eine Woche Downhill-Skaten auf einer Strasse mit 18 Haarnadelkurven, was für ein geiles Event. Es war intensiv mit viel Muskelkater und zielich
-coverImage: /streetsurfclub-gh/images/uploads/115178d7.jpg
+coverImage: /images/uploads/115178d7.jpg
 coverImageWidth: 1271
 coverImageHeight: 908
 publishedAt: 2024-07-30

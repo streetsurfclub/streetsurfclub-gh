@@ -2,7 +2,7 @@
 title: "10vor10 Reportage: Ganz bestimmt ein bisschen Verrückt"
 slug: 10vor10-reportage-ganz-bestimmt-ein-bisschen-verrueckt
 description: Das staatliche Propagandaministerium hat sich das Club - Propagandaministerium zum Vorbild genommen und eine Horde Skater auf einem Sonntagsausflug
-coverImage: /streetsurfclub-gh/images/uploads/2474bf7b.jpg
+coverImage: /images/uploads/2474bf7b.jpg
 coverImageWidth: 400
 coverImageHeight: 300
 publishedAt: 2007-09-20

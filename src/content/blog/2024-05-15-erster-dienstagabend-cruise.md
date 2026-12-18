@@ -2,7 +2,7 @@
 title: Erster Dienstagabend-Cruise
 slug: erster-dienstagabend-cruise
 description: Mit den Longboards düsten wir mehrmals vom Obernau zum Pilatusplatz. Dies ist eine super Carvingstrecke für alle Niveaus. Danach mit dem Bus wieder
-coverImage: /streetsurfclub-gh/images/uploads/98673f31.jpg
+coverImage: /images/uploads/98673f31.jpg
 coverImageWidth: 3384
 coverImageHeight: 1910
 publishedAt: 2024-05-15

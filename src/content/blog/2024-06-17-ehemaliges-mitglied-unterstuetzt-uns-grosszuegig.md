@@ -2,7 +2,7 @@
 title: Ehemaliges Mitglied unterstützt uns grosszügig!
 slug: ehemaliges-mitglied-unterstuetzt-uns-grosszuegig
 description: Um den Einstieg ins Longoarden zu erleichtern, haben wir nun eine Kiste mit diversem Leihmaterial. Eine grosse Unterstützung bot uns Alex, ein
-coverImage: /streetsurfclub-gh/images/uploads/e0f06de7.jpg
+coverImage: /images/uploads/e0f06de7.jpg
 coverImageWidth: 3360
 coverImageHeight: 5558
 publishedAt: 2024-06-17

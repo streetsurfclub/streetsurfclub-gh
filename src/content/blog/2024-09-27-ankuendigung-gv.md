@@ -2,7 +2,7 @@
 title: Ankündigung GV
 slug: ankuendigung-gv
 description: Am Freitag 8. November findet die Generalversammlung des Streetsurfclubs statt. Wir werden den Abend in der alten Teigi in Kriens verbringen. Dank
-coverImage: /streetsurfclub-gh/images/uploads/b6b8dac6.png
+coverImage: /images/uploads/b6b8dac6.png
 coverImageWidth: 425
 coverImageHeight: 640
 publishedAt: 2024-09-27

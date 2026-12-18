@@ -2,7 +2,7 @@
 title: Skate-Revival am Oberalppass
 slug: skate-revival-am-oberalppass
 description: Nach zwei Jahren Pause konnten wir endlich wieder den Oberalppass skaten. 2024 hatte uns der Dauerregen einen Strich durch die Rechnung gemacht, und
-coverImage: /streetsurfclub-gh/images/uploads/129f7bd9.jpg
+coverImage: /images/uploads/129f7bd9.jpg
 coverImageWidth: 3165
 coverImageHeight: 2753
 publishedAt: 2025-04-23

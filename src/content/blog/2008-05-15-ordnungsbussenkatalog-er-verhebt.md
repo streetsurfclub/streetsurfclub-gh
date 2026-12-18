@@ -2,7 +2,7 @@
 title: "Ordnungsbussenkatalog: Er verhebt!!"
 slug: ordnungsbussenkatalog-er-verhebt
 description: Kennt jemand das deutsche Wort für „verhebt“? Egal. Jedenfalls funktionierts, dass einem Anzeigen und Bussen in dreistelliger Höhe erspart bleiben.
-coverImage: /streetsurfclub-gh/images/uploads/4bb2be54.jpg
+coverImage: /images/uploads/4bb2be54.jpg
 coverImageWidth: 400
 coverImageHeight: 284
 publishedAt: 2008-05-15

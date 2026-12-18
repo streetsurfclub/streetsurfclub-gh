@@ -2,7 +2,7 @@
 title: Ein Duzend Skater
 slug: ein-duzend-skater
 description: Dank dem guten Wetter konnte der Dienstags-Cruise wieder einmal stattfinden. Eine diverse Truppe von 12 Männer und Frauen verschiedensten Alters,
-coverImage: /streetsurfclub-gh/images/uploads/9ca41d67.jpg
+coverImage: /images/uploads/9ca41d67.jpg
 coverImageWidth: 4000
 coverImageHeight: 6000
 publishedAt: 2024-06-20

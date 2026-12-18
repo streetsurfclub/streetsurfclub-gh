@@ -2,7 +2,7 @@
 title: Surfskaten am Montag – Die beste Art, die Woche zu starten
 slug: surfskaten-am-montag-die-beste-art-die-woche-zu-starten
 description: Seit dem Frühling 2025 ist der Surfskate-Montag fixer Bestandteil im Programm des Streetsurfclubs und kaum noch wegzudenken. Wer einmal da war,
-coverImage: /streetsurfclub-gh/images/uploads/2ff0b11f.jpg
+coverImage: /images/uploads/2ff0b11f.jpg
 coverImageWidth: 396
 coverImageHeight: 640
 publishedAt: 2025-07-01

@@ -2,7 +2,7 @@
 title: "NOTB 2006: Ssaplesmirg"
 slug: notb-2006-ssaplesmirg
 description: "Auuuuuuuuuuuuuu... Werwölfe, Vampire und Rollbrettfahrer – es ist wieder soweit: NOTB! DAS 2006er Vollmond – Asphalt – Bier – Grill – Gröl – Fest"
-coverImage: /streetsurfclub-gh/images/uploads/154a8af1.png
+coverImage: /images/uploads/154a8af1.png
 coverImageWidth: 903
 coverImageHeight: 898
 publishedAt: 2006-06-07

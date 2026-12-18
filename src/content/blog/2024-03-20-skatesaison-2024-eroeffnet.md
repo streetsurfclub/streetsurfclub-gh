@@ -2,7 +2,7 @@
 title: Skatesaison 2024 eröffnet
 slug: skatesaison-2024-eroeffnet
 description: Seit dem ersten Wochenende im März ist die Skatesaison nun richtig eröffnet. Am Sonnenberg trainierten wir jede Woche, Dominik und Ronny vor allem
-coverImage: /streetsurfclub-gh/images/uploads/5cdc303e.jpg
+coverImage: /images/uploads/5cdc303e.jpg
 coverImageWidth: 790
 coverImageHeight: 661
 publishedAt: 2024-03-20

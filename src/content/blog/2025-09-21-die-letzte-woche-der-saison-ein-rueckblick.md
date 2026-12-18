@@ -2,7 +2,7 @@
 title: Die letzte Woche der Saison – ein Rückblick
 slug: die-letzte-woche-der-saison-ein-rueckblick
 description: Die letzte Woche der Saison hat sich noch einmal von ihrer besten Seite gezeigt. Sonne, Herbststimmung und jede Menge gute Vibes haben die Tage
-coverImage: /streetsurfclub-gh/images/uploads/4bfd3ab6.jpg
+coverImage: /images/uploads/4bfd3ab6.jpg
 coverImageWidth: 4666
 coverImageHeight: 3606
 publishedAt: 2025-09-21

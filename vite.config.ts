@@ -14,7 +14,7 @@ function countPosts(): number {
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/streetsurfclub-gh/',
+  base: '/',
   build: {
     target: ['es2020'],
   },
@@ -55,7 +55,7 @@ export default defineConfig({
             },
           ];
         },
-        sitemap: { host: 'https://streetsurfclub.github.io/streetsurfclub-gh' },
+        sitemap: { host: 'https://streetsurfclub.ch' },
       },
     }),
   ],

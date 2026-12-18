@@ -2,7 +2,7 @@
 title: Gioasteka Freeride - Ein Pflichttermin auf dem San Bernardino
 slug: gioasteka-freeride-ein-pflichttermin-auf-dem-san-bernardino
 description: Die 16. Edition vom Gioasteka Freeride hat wieder einmal bewiesen, warum dieser Event als legendärster Freeride-Event der Schweiz gilt. Auf dem San
-coverImage: /streetsurfclub-gh/images/uploads/ae326bc6.jpg
+coverImage: /images/uploads/ae326bc6.jpg
 coverImageWidth: 427
 coverImageHeight: 640
 publishedAt: 2025-08-26
