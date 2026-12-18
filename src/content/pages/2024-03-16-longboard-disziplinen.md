@@ -1,6 +1,7 @@
 ---
 title: Longboard Disziplinen
 slug: longboard-disziplinen
+order: 4
 description: Longboarding – die Kunst des Asphaltsurfens Die Vielseitigkeit des Sportes ist enorm. Nebst dem klassischen Cruisen, was viele Leute mit Longboarden
 ---
 
