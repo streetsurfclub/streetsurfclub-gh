@@ -339,8 +339,8 @@ app-root {
   display: flex;
   flex-wrap: nowrap;      /* never two lines — hamburger kicks in ≤1024px instead */
   min-width: 0;
-  gap: 1.2rem;
-  font-size: 1.2rem;        /* the one knob — inherited by all links */
+  gap: 1.4rem;
+  font-size: 1.15rem;       /* the one knob — inherited by all links */
   list-style: none;
   margin: 0;
   padding: 0;
@@ -443,15 +443,15 @@ app-root {
 
 @media (max-width: 1400px) {
   .nav-links {
-    gap: 1.1rem;
-    font-size: 1.0rem;
+    gap: 1.3rem;
+    font-size: 0.95rem;
   }
 }
 
 @media (max-width: 1200px) {
   .nav-links {
-    gap: 1.0rem;
-    font-size: 0.9rem;
+    gap: 1.2rem;
+    font-size: 0.85rem;
   }
 }
 
