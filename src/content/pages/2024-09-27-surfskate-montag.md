@@ -1,7 +1,7 @@
 ---
 title: Surfskate-Montag
 slug: surfskate-montag
-order: 6
+order: 2
 description: In den letzten Jahren genoss das Surfskaten enormen Aufschwung. Bei dieser Disziplin imitiert man das Wellenreiten auf dem Asphalt. Jeden Montagabend
 ---
 
