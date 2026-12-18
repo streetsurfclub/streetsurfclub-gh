@@ -1,7 +1,7 @@
 ---
 title: Dienstags-Cruise
 slug: dienstags-cruise
-order: 1
+order: 3
 description: Jeden Dienstag findet der Feierabend-Cruise des Streetsurfclubs statt. Vom Obernau sausen wir runter zum Eichhof und mit dem Bus geht es wieder hoch.
 ---
 
