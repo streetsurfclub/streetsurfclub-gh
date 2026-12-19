@@ -521,37 +521,57 @@ app-root {
   color: var(--on-accent-hover);
 }
 
-/* ── Post grid — masonry via CSS columns (css-nojs multi-column pattern):
-   1/2/3 cols, 40px gutter, cards flow down columns ───────────────────── */
+/* ── Continuous masonry — measured grid row spans let later cards fill
+   shorter columns. CSS columns remain as SSR/no-ResizeObserver fallback. ── */
 
 .post-list {
+  --masonry-row-height: 8px;
+  --masonry-gap: 48px;
   list-style: none;
   padding: 0;
   margin: 0;
   columns: 1;
   column-gap: clamp(24px, 4vw, 48px);
 }
+.post-list.masonry-ready {
+  columns: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: var(--masonry-row-height);
+  grid-auto-flow: dense;
+  align-items: start;
+  row-gap: 0;
+}
+.post-list > li {
+  list-style: none;
+  min-width: 0;
+}
+.post-item {
+  break-inside: avoid;
+  margin: 0 0 var(--masonry-gap);
+}
+.post-empty {
+  margin: 0 0 var(--masonry-gap);
+}
+.post-list.masonry-ready > .post-item {
+  grid-row-end: span var(--masonry-rows, 1);
+  break-inside: auto;
+  margin: 0;
+  padding-bottom: var(--masonry-gap);
+}
 @media (min-width: 768px) {
   .post-list { columns: 2; }
+  .post-list.masonry-ready { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 992px) {
   .post-list { columns: 3; }
-}
-
-.post-list li {
-  list-style: none;
-  min-width: 0;
-  break-inside: avoid; /* never split a card across columns */
-  margin-bottom: 48px;
+  .post-list.masonry-ready { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 li[class^="tag-"] {
   margin-bottom: 5px;
 }
 
-/* NOTE: no content-visibility here — inside CSS columns it makes the browser
-   rebalance column heights whenever a card enters/leaves the viewport
-   (placeholder size ≠ real size), so every card visibly jumps ("render-loop"). */
 .post-card {
   /* card border + bold accent top edge, rotating through Salubra accents */
   border: 1px solid var(--line);
@@ -590,37 +610,10 @@ li[class^="tag-"] {
   }
 }
 
-/* Pagination */
-.pagination {
+/* Infinite-scroll sentinel + manual fallback for unavailable observers. */
+.load-more {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem;
-  margin-top: 40px;
-}
-
-.page-link {
-  display: inline-block;
-  padding: 0.5rem 0.85rem;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  color: var(--ink);
-  font-size: 0.9rem;
-  font-weight: 500;
-  text-decoration: none;
-  transition: background 0.2s ease, border-color 0.2s ease;
-}
-
-a.page-link:hover {
-  background: var(--pill);
-  color: var(--on-pill);
-}
-
-.page-link.current {
-  background: var(--strong-bg);
-  border-color: var(--strong-bg);
-  color: var(--strong-fg);
-  font-weight: 600;
+  justify-content: center;
 }
 
 .post-card > a {
