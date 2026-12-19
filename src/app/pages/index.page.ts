@@ -1,18 +1,18 @@
-import { Component, computed, inject } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { DatePipe } from '@angular/common';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { injectContentFiles } from '@analogjs/content';
 
 import { PostAttributes } from '../post.model';
 import { PageAttributes } from '../page.model';
 import { injectSiteSettings } from '../site-settings';
-import { PostList, POSTS_PER_PAGE } from '../post-list';
+import { PostList } from '../post-list';
 import { PostSearch, filterPostsByQuery, filterPostsByTag } from '../post-search';
 
 @Component({
   selector: 'app-home',
-  imports: [RouterLink, DatePipe, PostList, PostSearch],
+  imports: [RouterLink, PostList, PostSearch],
+  changeDetection: ChangeDetectionStrategy.OnPush,
   template: `
     <header class="hero">
       <div class="container">
@@ -53,7 +53,7 @@ import { PostSearch, filterPostsByQuery, filterPostsByTag } from '../post-search
             &mdash; <a [routerLink]="[]" [queryParams]="{ tag: null, q: null }">zurücksetzen</a>
           </p>
         }
-        <app-post-list [posts]="posts()" [page]="1" [totalPages]="totalPages()" />
+        <app-post-list [posts]="posts()" />
 
 
       </div>
@@ -87,12 +87,5 @@ export default class HomePage {
     if (q) r = filterPostsByQuery(r, q);
     return t || q ? r : null;
   });
-  readonly posts = computed(
-    () => this.results() ?? this.allPosts.slice(0, POSTS_PER_PAGE),
-  );
-  readonly totalPages = computed(() =>
-    this.results()
-      ? 1
-      : Math.max(1, Math.ceil(this.allPosts.length / POSTS_PER_PAGE)),
-  );
+  readonly posts = computed(() => this.results() ?? this.allPosts);
 }

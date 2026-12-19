@@ -22,7 +22,6 @@ export const appConfig: ApplicationConfig = {
     { provide: LOCALE_ID, useValue: 'de' },
     provideBrowserGlobalErrorListeners(),
     provideFileRouter(
-      // SPA paging (/posts/2 → /posts/3) should land at the top of the list
       withInMemoryScrolling({ scrollPositionRestoration: 'top' }),
     ),
     provideContent(withMarkdownRenderer(), withPrismHighlighter()),
