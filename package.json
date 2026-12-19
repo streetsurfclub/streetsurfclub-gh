@@ -14,8 +14,8 @@
   },
   "private": true,
   "dependencies": {
-    "@analogjs/content": "2.9.2",
-    "@analogjs/router": "2.9.2",
+    "@analogjs/content": "2.9.8",
+    "@analogjs/router": "2.9.8",
     "@angular/common": "^21.0.6",
     "@angular/compiler": "^21.0.6",
     "@angular/core": "^21.0.6",
